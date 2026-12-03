@@ -1937,7 +1937,7 @@
           "name": "HIPAA compliance",
           "price": 297,
           "unit": "per month, account-wide",
-          "note": "Available on any plan. Once purchased and enabled it cannot be deactivated.",
+          "note": "Available on any plan, billed once for the agency account, but switched on separately in each sub-account that needs it; once enabled it cannot be deactivated. HighLevel's HIPAA page, saved on 2 December 2026, also quotes $2,970 a year.",
           "source": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide"
         },
         {
@@ -2179,7 +2179,7 @@
           "name": "WhatsApp utility template message (US & Canada)",
           "rate": 0.0034,
           "unit": "per delivered message",
-          "note": "HighLevel's table listed $0.0036 on 26 September 2026 and lists $0.0034 in the guide as updated on 4 November 2026. $0.0034 is also the pre-fee rate in its October 2026 CSV, so the 5% payment-processing fee may come on top. Billable in and out of the 24-hour customer service window since 1 October 2026; until 30 September 2026 it was free inside an open window.",
+          "note": "HighLevel's table listed $0.0036 on 26 September 2026 and lists $0.0034 in the guide as updated on 4 November 2026. $0.0034 is also the pre-fee rate in its October 2026 CSV on both dates, and $0.0034 plus 5% is the old $0.0036, so the table most likely dropped the 5% payment-processing fee from this one cell and the billed rate is still about $0.0036. Billable in and out of the 24-hour customer service window since 1 October 2026; until 30 September 2026 it was free inside an open window.",
           "source": "https://help.gohighlevel.com/support/solutions/articles/155000001428"
         }
       ],
@@ -2380,7 +2380,7 @@
         "The Workflow Pro unit: HighLevel's Pricing Guide calls the $10 tier a price \"for the agency\" in one line but lists it per enabled sub-account in its table, and the Workflow Pro article counts allowances per sub-account. The record treats it as per sub-account.",
         "Annual plan prices: the pricing page as saved on 16 November 2026 shows no annual toggle and no yearly prices. $970, $2,970 and $4,970 remain in page elements the stylesheet hides (the $2,970 and $4,970 elements sit in the Founder and Unlimited cards the wrong way round), and the dedicated IP article (5 November 2026) still names the $297/$2970 and $497/$4970 plans, as do the phone and email rebilling articles (both modified 27 October 2026). Starter's $970 has no visible source newer than 26 September 2026. The record keeps the September annual prices; confirm at checkout.",
         "Plan card rewording on the pricing page (16 November 2026): Starter's card no longer lists '3 Sub-Accounts' or '24/7 Support' (the page's FAQ still gives 3 sub-accounts, and the card now says 'Chat and phone support'); 'White-label desktop app' now sits on the Unlimited card, while the page's FAQ says without naming a plan that you can white-label the desktop web app, so whether Starter includes it is not stated; the Founder card no longer lists user/agent reporting or advanced API access (HighLevel's Founder article confirms advanced API access).",
-        "API access by plan: HighLevel's API article, rewritten on 13 November 2026, no longer separates location-level keys from agency-level keys and OAuth. It gives Starter, Unlimited and Founder OAuth 2.0 and Private Integration Tokens, documents the Create Sub-Account and Enable SaaS endpoints as needing Agency Pro, and says those restrictions still have to be mapped to the Founder plan. The pricing page lists 'Basic API access' on the Unlimited card only, and the Founder article says advanced API access is included. Which other endpoints are restricted is not stated."
+        "API access by plan: HighLevel's API article, rewritten on 13 November 2026 and edited again on 27 November, gives Starter, Unlimited and Founder OAuth 2.0 and Private Integration Tokens, and documents the Create Sub-Account and Enable SaaS endpoints as needing the Founder plan. HighLevel's labels still disagree: the private integrations article calls Starter 'Standard', Unlimited 'Basic' and Founder 'Advanced' API access, while the pricing page lists 'Basic API access' on the Unlimited card only. Which other endpoints are restricted is not stated."
       ],
       "sources": [
         {
@@ -2540,7 +2540,7 @@
         },
         {
           "url": "https://www.gohighlevel.com/crm",
-          "label": "HighLevel crm page page",
+          "label": "HighLevel CRM page",
           "checkedOn": "2026-11-16"
         },
         {
@@ -2902,6 +2902,511 @@
           "url": "https://www.gohighlevel.com/wordpress",
           "label": "HighLevel WordPress page",
           "checkedOn": "2026-11-16"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000983084-hipaa-compliance-with-highlevel",
+          "label": "HighLevel help: HIPAA Compliance With HighLevel (updated 10 November 2026)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://www.gohighlevel.com/hipaa",
+          "label": "HighLevel HIPAA page",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001060529-highlevel-api",
+          "label": "HighLevel help: HighLevel API Documentation (updated 27 November 2026)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003054-private-integrations-everything-you-need-to-know",
+          "label": "HighLevel help: Private Integrations, everything you need to know (updated 16 November 2026)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/",
+          "label": "HighLevel developer docs: OAuth 2.0",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://marketplace.gohighlevel.com/docs/webhook/WebhookIntegrationGuide/",
+          "label": "HighLevel developer docs: Webhook Integration Guide",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001062094",
+          "label": "HighLevel help center: smart lists",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001982",
+          "label": "HighLevel help center: understanding pipelines",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001983",
+          "label": "HighLevel help center: understanding opportunities",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005062",
+          "label": "HighLevel help center: setting up pipelines and opportunities",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001161579",
+          "label": "HighLevel help center: custom fields",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005529",
+          "label": "HighLevel help center: unified task management",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006610",
+          "label": "HighLevel help center: Conversations tab",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008109",
+          "label": "HighLevel help center: opportunities widgets in dashboards and reports",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004432-importing-contacts-using-a-csv-file",
+          "label": "HighLevel help center: importing contacts using a CSV file (re-check)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001980-how-to-set-up-whatsapp-for-a-sub-account",
+          "label": "How to Set Up WhatsApp for a Sub-Account (help center)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001206216-whatsapp-full-setup-guide-for-agency",
+          "label": "WhatsApp Full Setup Guide for Agency (reselling and billing, help center)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001637-whatsapp-messaging-limits",
+          "label": "WhatsApp - Messaging Limits (help center)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003417-whatsapp-coexistence-feature-for-dual-platform-messaging",
+          "label": "WhatsApp Coexistence (help center)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002698-whatsapp-faqs",
+          "label": "WhatsApp FAQs (help center)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002352-how-to-use-leadconnector-twilio-phone-number-for-whatsapp-business-account",
+          "label": "How to use a LeadConnector/Twilio number for WhatsApp Business (help center)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001059689-setting-up-smtp-providers",
+          "label": "HighLevel help center: SMTP setup guide (own SMTP provider)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000981677-mailgun-overview",
+          "label": "HighLevel help center: Mailgun overview, pricing and domain setup options",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005059-getting-started-launch-an-email-campaign",
+          "label": "HighLevel help center: launch an email campaign",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001215255-email-templates-vs-email-campaigns",
+          "label": "HighLevel help center: email templates vs email campaigns",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001215379-batch-schedule-email-campaigns",
+          "label": "HighLevel help center: batch schedule email campaigns (send rate limits)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001021-email-sending-guide-email-best-practices-email-warm-up",
+          "label": "HighLevel help center: email best practices and warm-up guide",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001634-achieving-compliance-meeting-google-and-yahoo-s-email-sender-requirements-in-2024",
+          "label": "HighLevel help center: Google and Yahoo sender requirements",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005242-domain-warmup-how-it-works-fixed-stage-model-",
+          "label": "HighLevel help center: domain warmup, fixed-stage model",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002288-getting-started-with-workflows",
+          "label": "HighLevel help center: getting started with workflows",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002471-workflow-action-if-else",
+          "label": "HighLevel help center: workflow action If/Else",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002470-workflow-action-wait",
+          "label": "HighLevel help center: workflow action Wait",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002294-what-are-workflow-actions-complete-list-",
+          "label": "HighLevel help center: complete list of workflow actions",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001239875-workflow-settings-overview",
+          "label": "HighLevel help center: workflow settings overview",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006100-workflow-ai-builder",
+          "label": "HighLevel help center: Workflow AI Builder",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002253-workflow-action-custom-code",
+          "label": "HighLevel help center: workflow action Custom Code (premium)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001466-workflow-action-array-functions-premium-",
+          "label": "HighLevel help center: Array Formatter workflow action (no longer premium)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://ideas.gohighlevel.com/changelog/new-choose-when-complimentary-credits-are-issued-after-trial-or-on-sign-up",
+          "label": "HighLevel changelog: SaaS plan complimentary credits after trial or on sign-up",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005072-getting-started-launch-a-course",
+          "label": "HighLevel help center: Getting Started - Launch a Course",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000213",
+          "label": "HighLevel help center: create a product and attach it to a membership course offer",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008978",
+          "label": "HighLevel help center: Course Pricing, sell courses without an offer (limited rollout)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006758-course-preview-and-drip-scheduling-improvements",
+          "label": "HighLevel help center: course preview and drip scheduling improvements",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001141015",
+          "label": "HighLevel help center: how to build courses and membership sites",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001236",
+          "label": "HighLevel help center: issue certificates on course completion",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005181",
+          "label": "HighLevel help center: download and share certificates and badges",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000280",
+          "label": "HighLevel help center: set up, customize and manage Communities",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008223",
+          "label": "HighLevel help center: Communities new experience in the unified Client Portal and GoKollab (beta)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001233",
+          "label": "HighLevel help center: Paid Groups in Communities",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001238",
+          "label": "HighLevel help center: add and manage courses in Communities (Learning tab)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000193",
+          "label": "HighLevel help center: how to set up the Client Portal",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008402",
+          "label": "HighLevel help center: Unified Client Portal experience (Labs)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002617",
+          "label": "HighLevel help center: Client Portal Branded Mobile App setup guide for agencies",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000980328",
+          "label": "HighLevel help center: How to Customize the Review Request Messages (SMS/Email)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001222899",
+          "label": "HighLevel help center: How to Integrate Google Business Profile (GBP) With HighLevel",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000997",
+          "label": "HighLevel help center: Customizing Review Widgets in Reputation",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005684",
+          "label": "HighLevel help center: Reputation Management: New Widget Types + Full AI Summary Control",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001074",
+          "label": "HighLevel help center: Reviews AI: Suggestive and Auto-Pilot Modes",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005156",
+          "label": "HighLevel help center: Getting Started with Reviews AI Agents",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003579",
+          "label": "HighLevel help center: Reputation Management: Drip Mode in Reviews AI",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003873",
+          "label": "HighLevel help center: Workflow Triggers for Google and Facebook Reviews",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004584",
+          "label": "HighLevel help center: Integrating Multiple Review Platforms",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005201",
+          "label": "HighLevel help center: Guided Review Setup Wizard (Reputation Management)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004569",
+          "label": "HighLevel help center: How to Address Negative Reviews and Manage Reputation",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004137",
+          "label": "HighLevel help center: Review Request Balancing Across Platforms",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001222767",
+          "label": "HighLevel help center: Reputation Overview Dashboard",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004803",
+          "label": "HighLevel help center: Multi-Channel Review Requests",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001180761",
+          "label": "HighLevel help center: How to Dispute a Google Review",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004162",
+          "label": "HighLevel help center: Spam Detection of Reviews",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002775",
+          "label": "HighLevel help center: Digital QR Code for Review Generation",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://www.gohighlevel.com/post/free-mobile-app",
+          "label": "HighLevel blog: the free LeadConnector mobile app (download, login, features)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008398-highlevel-mobile-app-experience",
+          "label": "HighLevel help center: HighLevel Mobile App Experience (redesigned app, Labs)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005543-outbound-calling-using-the-highlevel-mobile-app",
+          "label": "HighLevel help center: outbound calling in the mobile app",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001224659-inbound-calling-on-mobile-app-new-release-",
+          "label": "HighLevel help center: forward inbound calls to the mobile app",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000009027-use-your-existing-verified-number-for-calls-in-the-highlevel-mobile-app",
+          "label": "HighLevel help center: calling from a verified existing number in the mobile app",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008971-diagnose-mobile-app-notification-issues",
+          "label": "HighLevel help center: diagnose mobile app notification issues",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006704-download-highlevel-leadconnector-desktop-app-for-windows-macos-linux",
+          "label": "HighLevel help center: HighLevel and LeadConnector desktop app download",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005063",
+          "label": "HighLevel help center: Getting Started - Setup Social Planner",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004101",
+          "label": "HighLevel help center: Social Planner advanced analytics (Statistics)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005542",
+          "label": "HighLevel help center: Social Planner - Advanced CSV for Bulk Scheduling",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000648",
+          "label": "HighLevel help center: Social Planner - Recurring Social Posts",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001229834",
+          "label": "HighLevel help center: How to Use Post Approvals in Social Planner",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000007623",
+          "label": "HighLevel help center: External Link Approval Flow in Social Planner",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001234788",
+          "label": "HighLevel help center: Content AI with Social Planner (guided content questions)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001210585",
+          "label": "HighLevel help center: Social Planner content guidelines: image, video and text",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000007733",
+          "label": "HighLevel help center: Social Planner - Post Sync",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000009162",
+          "label": "HighLevel help center: Workflow Trigger - Social Planner Posts",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002369",
+          "label": "HighLevel help center: Integrating Google with HighLevel Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002371",
+          "label": "HighLevel help center: Integrating Outlook with HighLevel Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002374",
+          "label": "HighLevel help center: Setting Up Linked Calendars & Conflict Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000875",
+          "label": "HighLevel help center: Collecting Payments in Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003441",
+          "label": "HighLevel help center: Calendar: Email, In-App, SMS & Whatsapp Appointment Notifications",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001484",
+          "label": "HighLevel help center: Appointment Distribution Logic for Round Robin Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006096",
+          "label": "HighLevel help center: Calendar View - Services",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005061",
+          "label": "HighLevel help center: Getting Started - Setup A Booking Calendar",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000982201",
+          "label": "HighLevel help center: Embedding HighLevel Calendars using HTML Code",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003554",
+          "label": "HighLevel help center: How to Create a Class Booking Calendar",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000007517",
+          "label": "HighLevel help center: How to Create Event Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005050",
+          "label": "HighLevel help center: How Calendly Syncs With HighLevel Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003557",
+          "label": "HighLevel help center: Creating Collective Booking Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001161",
+          "label": "HighLevel help center: How to Create Service Menus for Calendars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002738",
+          "label": "HighLevel help center: Cancellation & Reschedule Policy (Booking Widget)",
+          "checkedOn": "2026-12-02"
         }
       ]
     },
@@ -7542,6 +8047,386 @@
           "url": "https://systeme.io/templates",
           "label": "Systeme.io templates page",
           "checkedOn": "2026-11-16"
+        },
+        {
+          "url": "https://help.systeme.io/article/1752-integrate-razorpay-systeme",
+          "label": "Systeme.io help center: integrating Razorpay (India-registered merchants)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1810-how-to-integrate-flutterwave-with-systeme-io",
+          "label": "Systeme.io help center: integrating Flutterwave (African merchants)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1965-how-to-integrate-mollie-with-systeme-io",
+          "label": "Systeme.io help center: integrating Mollie (EU merchants)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2096-how-to-integrate-your-mercado-pago-account-with-systeme-io",
+          "label": "Systeme.io help center: integrating Mercado Pago",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2146-how-to-integrate-gocardless-with-systeme-io",
+          "label": "Systeme.io help center: integrating GoCardless",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2225-how-to-integrate-xendit-with-systeme-io",
+          "label": "Systeme.io help center: integrating Xendit (Indonesia and the Philippines)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2967-how-to-integrate-secure-and-pay-with-systeme-io",
+          "label": "Systeme.io help center: integrating Secure and Pay",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/how-to-integrate-square-with-systeme-io",
+          "label": "Systeme.io help center: integrating Square",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/3813-how-to-integrate-apple-pay-on-systemeio-via-stripe",
+          "label": "Systeme.io help center: Apple Pay through Stripe",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/how-to-offer-mb-way-payments-in-systeme-io",
+          "label": "Systeme.io help center: MB WAY payments through Stripe",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/281-how-vat-is-managed-in-systeme-io",
+          "label": "Systeme.io help center: how VAT is managed",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/260-how-to-charge-vat-to-your-customers",
+          "label": "Systeme.io help center: charging VAT to customers",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/10860-how-uk-vat-is-handled-in-systeme-io",
+          "label": "Systeme.io help center: how UK VAT is handled",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/267-how-to-change-the-default-currency-of-your-offers",
+          "label": "Systeme.io help center: default currency of offers",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1969-is-it-possible-to-change-the-currency-of-an-existent-sales-funnel",
+          "label": "Systeme.io help center: changing the currency of an existing funnel",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/296-restrictions-on-the-use-of-indian-rupee-currency",
+          "label": "Systeme.io help center: restrictions on Indian rupee payments",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4450-stripe-radar-for-fraud-protection",
+          "label": "Systeme.io help center: Stripe Radar fraud protection",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/314-why-my-paypal-payments-do-not-appear",
+          "label": "Systeme.io help center: PayPal payments missing from transactions",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/140-automation-rules",
+          "label": "Systeme.io help center: how automation rules work",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1542-workflow-feature",
+          "label": "Systeme.io help center: creating workflows",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2930-how-to-use-systeme-ios-webhook-service",
+          "label": "Systeme.io help center: account webhook service",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/144-how-to-create-and-trigger-a-webhook-after-an-opt-in-or-a-sale",
+          "label": "Systeme.io help center: Send webhook action in rules and workflows",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2323-how-to-use-systeme-io-public-api",
+          "label": "Systeme.io help center: public API",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1573-how-to-integrate-activecampaign-with-systeme-io",
+          "label": "Systeme.io help center: ActiveCampaign integration",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/11414-how-to-manage-your-automation-rules-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing automation rules and workflows with the MCP server",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/628-is-it-possible-to-integrate-systeme-io-with-an-external-autoresponder",
+          "label": "Systeme.io help center: external autoresponders",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/3739-how-to-integrate-google-sheets-with-systeme-io",
+          "label": "Systeme.io help center: Google Sheets integration",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://zapier.com/apps/systemeio/integrations",
+          "label": "Zapier app directory: systeme.io triggers and actions",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/10542-how-to-offer-klarna-payments-in-systeme-io",
+          "label": "Systeme.io help center: Klarna payments through Stripe",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/367-how-to-set-up-an-email-campaign",
+          "label": "Systeme.io help center: setting up an email campaign (sequence)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/358-how-to-send-or-schedule-a-newsletter",
+          "label": "Systeme.io help center: sending or scheduling a newsletter",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/284-how-to-automate-the-sending-of-a-series-of-emails-campaign",
+          "label": "Systeme.io help center: starting an email sequence with an automation rule",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/10950-how-to-set-up-an-a-b-test-for-your-newsletters",
+          "label": "Systeme.io help center: A/B testing newsletters",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4512-how-much-does-it-cost-to-send-1-million-emails-a-month-with-systeme-io",
+          "label": "Systeme.io help center: cost of sending 1 million emails a month",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4472-does-systeme-io-work-with-large-email-lists",
+          "label": "Systeme.io help center: large email lists and sender pools",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4468-do-you-need-a-dedicated-ip-to-send-emails-with-systeme-io",
+          "label": "Systeme.io help center: shared and dedicated IPs, pool reassignment rules",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/637-how-to-send-emails-with-your-own-sendgrid-account",
+          "label": "Systeme.io help center: sending through your own SendGrid account",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/272-is-it-possible-to-use-a-private-email-address-to-send-emails-from-systemeio",
+          "label": "Systeme.io help center: personal (Gmail, Yahoo, Outlook) sender addresses",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/227-my-emails-are-not-being-sent",
+          "label": "Systeme.io help center: why emails are pending or not sent",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/238-how-to-import-or-export-a-contact-list",
+          "label": "Systeme.io help center: importing and exporting contacts",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/289-how-to-resend-a-newsletter-for-those-who-didn-t-open-it",
+          "label": "Systeme.io help center: resending a newsletter to non-openers",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4247-general-guidelines-and-best-practices-for-email-deliverability-during-the-first-few-days",
+          "label": "Systeme.io help center: deliverability in the first days",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/265-how-to-create-automated-webinars",
+          "label": "Systeme.io help center: creating automated webinars",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://systeme.io/automated-webinars",
+          "label": "Systeme.io automated webinars feature page",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2145-how-do-you-control-access-to-resources-for-subscriptions",
+          "label": "Systeme.io help center: when subscription buyers get access to a course or community",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2048-how-to-sell-a-course-bundle",
+          "label": "Systeme.io help center: selling a course bundle",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1650-how-to-access-your-student-dashboard",
+          "label": "Systeme.io help center: the student dashboard",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4526-how-to-create-a-website",
+          "label": "Systeme.io help center: creating a website (pages, menu, SEO, blog, domains)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1596-what-are-the-different-methods-to-create-a-website",
+          "label": "Systeme.io help center: methods to create a website",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1005-when-to-use-the-sales-funnel-feature-and-the-blog-feature",
+          "label": "Systeme.io help center: when to use a sales funnel or a blog",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/175-how-to-create-a-blog-with-systemeio",
+          "label": "Systeme.io help center: creating a blog",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/359-how-to-create-a-blog-post",
+          "label": "Systeme.io help center: creating a blog post",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/510-what-is-the-search-engine-optimisation-seo-part-for",
+          "label": "Systeme.io help center: the SEO section of the page editor",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/617-how-to-make-your-page-visible-or-not-visible-to-search-engines",
+          "label": "Systeme.io help center: showing or hiding a page from search engines",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1728-update-page-metadata-social-networks",
+          "label": "Systeme.io help center: social media previews (debug metadata)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/11064-how-to-use-the-rss-feed-for-your-systeme-io-blog",
+          "label": "Systeme.io help center: the blog RSS feed",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1690-create-blog-category",
+          "label": "Systeme.io help center: creating a blog category",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/641-how-to-create-a-blog-menu",
+          "label": "Systeme.io help center: creating a blog menu",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2108-how-to-create-a-custom-404-page",
+          "label": "Systeme.io help center: creating a custom 404 page",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1592-how-to-integrate-a-form-or-a-popup-on-wordpress",
+          "label": "Systeme.io help center: adding a form or popup to a WordPress site",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://systeme.io/free-migration",
+          "label": "Systeme.io free migration service page, saved again (same offer and conditions)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2010-how-to-benefit-from-a-free-migration-to-systeme-io",
+          "label": "Systeme.io help center: getting a free migration (scope, 17-day average, process)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2360-how-to-migrate-your-business-from-clickfunnels-to-systeme-io",
+          "label": "Systeme.io help center: migrating from ClickFunnels",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2384-how-to-migrate-your-business-from-kajabi-to-systeme-io",
+          "label": "Systeme.io help center: migrating from Kajabi",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4345-how-to-migrate-without-hurting-your-email-deliverability",
+          "label": "Systeme.io help center: migrating without hurting email deliverability",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/10953-migration-of-your-contact-list-to-systeme-io-what-you-need-to-know-before-getting-started-advanced-tips",
+          "label": "Systeme.io help center: migrating a contact list (advanced tips)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/1709-invite-assistant-account",
+          "label": "Systeme.io help center: assistant accounts, saved again",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/4243-how-to-create-a-sub-account-on-systeme-io",
+          "label": "Systeme.io help center: sub-accounts, saved again",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/7532-white-label-feature",
+          "label": "Systeme.io help center: white label feature, saved again (updated 12 November 2026)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://systeme.io/white-label",
+          "label": "Systeme.io feature page: white label",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://systeme.io/sub-accounts",
+          "label": "Systeme.io feature page: sub-accounts",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/264-cancel-subscription-systeme",
+          "label": "Systeme.io help center: canceling a Systeme.io subscription (updated article)",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/137-how-to-cancel-a-customers-subscription",
+          "label": "Systeme.io help center: canceling a customer's subscription",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/10861-how-to-request-a-recovery-for-deleted-content",
+          "label": "Systeme.io help center: requesting recovery of deleted content",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/2007-how-to-export-the-transaction-summary-of-your-customers-on-an-excel-file",
+          "label": "Systeme.io help center: exporting transactions to CSV",
+          "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/166-how-to-contact-systeme-io-support",
+          "label": "Systeme.io help center: contacting customer support",
+          "checkedOn": "2026-12-02"
         }
       ]
     },
