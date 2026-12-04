@@ -1961,7 +1961,7 @@
           "name": "Branded Client Portal App",
           "price": 49,
           "unit": "per enabled sub-account per month",
-          "note": null,
+          "note": "HighLevel's pricing page and Pricing Guide (29 October 2026) give $49. Its older agency setup article for the app, last modified 25 September 2025 and saved on 2 December 2026, still says $79 a month per location; we follow the newer pricing pages.",
           "source": "https://help.gohighlevel.com/support/solutions/articles/155000001156-highlevel-pricing-guide"
         },
         {
@@ -3407,6 +3407,226 @@
           "url": "https://help.gohighlevel.com/support/solutions/articles/155000002738",
           "label": "HighLevel help center: Cancellation & Reschedule Policy (Booking Widget)",
           "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001230918-split-testing-in-funnels",
+          "label": "HighLevel help center: Split Testing in Funnels",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000980307",
+          "label": "HighLevel help center: How to Add a Two-Step Order Form to a Funnel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000007238",
+          "label": "HighLevel help center: How to Add a One-Step Order Form to a Funnel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006914-how-to-use-order-upsell-in-forms",
+          "label": "HighLevel help center: How to Use Order Upsell in Forms",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005767-forms-how-to-setup-and-use-order-bumps",
+          "label": "HighLevel help center: Forms - How to Setup and Use Order Bumps",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000980322-how-to-import-a-funnel-from-clickfunnels-",
+          "label": "HighLevel help center: How to import a Funnel From ClickFunnels",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006075",
+          "label": "HighLevel help center: Supported Payment Providers & Methods by Product Area",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000007346",
+          "label": "HighLevel help center: Configure Payment Providers by Channel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005073",
+          "label": "HighLevel help center: Getting Started - Connect Stripe",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001202185",
+          "label": "HighLevel help center: Text-To-Pay Links",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001219440",
+          "label": "HighLevel help center: How to Create and Manage Recurring Invoices in HighLevel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005547",
+          "label": "HighLevel help center: How to Set Up a Payment Link for Multiple Products (One-Time & Recurring)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000007524",
+          "label": "HighLevel help center: Getting Started with Coupons",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005519",
+          "label": "HighLevel help center: Adding Processing Charges or Additional Fees to Customer Payments",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003675",
+          "label": "HighLevel help center: How to Create and Send Estimates Using HighLevel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001153903",
+          "label": "HighLevel help center: Setting up QuickBooks Integration",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001231144",
+          "label": "HighLevel help center: Authorize.net integration for processing payments",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006908",
+          "label": "HighLevel help center: How to send your first Invoice using HighLevel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004549",
+          "label": "HighLevel help center: How to Create and Manage a Contact Form in HighLevel",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002951",
+          "label": "HighLevel help center: Enhanced form builder layouts",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001314",
+          "label": "HighLevel help center: Conditional Logic v2 in Forms",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005354",
+          "label": "HighLevel help center: Survey Builder: One Question at a Time",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004126",
+          "label": "HighLevel help center: Quiz Builder Guide",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004750",
+          "label": "HighLevel help center: Quiz scoring, categories and result pages",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004524",
+          "label": "HighLevel help center: Embedding HighLevel Forms on Non-HighLevel Websites",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004538",
+          "label": "HighLevel help center: Embedding options for forms: triggers, layouts and deactivation",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002550",
+          "label": "HighLevel help center: Workflow Trigger: Form Submitted",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003259",
+          "label": "HighLevel help center: Workflow Trigger: Survey Submitted",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004437",
+          "label": "HighLevel help center: Workflow Trigger: Quiz Submitted",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004650",
+          "label": "HighLevel help center: How to make form submissions secure from spammers",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004423",
+          "label": "HighLevel help center: Revamped Forms and Surveys Submissions Page",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006092",
+          "label": "HighLevel help center: Tracking external forms (External Tracking)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000004191",
+          "label": "HighLevel help center: Survey: create contact on partial completion",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48000979919",
+          "label": "HighLevel help center: Sticky Contact in Forms, Surveys and Calendars",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001884",
+          "label": "HighLevel help center: Payment in Forms (including donations)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002546",
+          "label": "HighLevel help center: How to sell products in forms",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008305",
+          "label": "HighLevel help center: Save Progress for Forms, Surveys & Quizzes",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002668",
+          "label": "HighLevel help center: Email validation in forms and surveys",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003195",
+          "label": "HighLevel help center: SMS verification in forms and surveys",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000001640",
+          "label": "HighLevel help center: Email notifications in forms and surveys",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001171922",
+          "label": "HighLevel help center: Adding files to contacts using a File Upload custom field",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000008711",
+          "label": "HighLevel help center: Schedule form, survey and quiz availability",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000003692",
+          "label": "HighLevel help center: JotForm to HighLevel migration guide",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000006443",
+          "label": "HighLevel help center: Typeform actions and triggers in workflows",
+          "checkedOn": "2026-12-03"
         }
       ]
     },
@@ -7358,7 +7578,10 @@
             "1 email campaign, 1 tag, 1 CRM pipeline",
             "No evergreen webinars",
             "USD 10,000 lifetime sales revenue cap",
-            "Systeme.io affiliate badge cannot be removed"
+            "Systeme.io affiliate badge cannot be removed",
+            "1 community (unlimited members)",
+            "1 booking calendar event type",
+            "50 physical product variants"
           ],
           "note": "Free forever, no credit card. The revenue cap comes from the terms (Article 5a), not the pricing page: Free accounts are capped at USD 10,000 in lifetime sales revenue, affiliate commissions excluded (the plans API also sets maxTotalRevenue to 1,000,000 cents on Free only). After the cap and a 3-day window, payment pages stop accepting new sales until you subscribe to a paid plan. You are not upgraded or charged automatically. The badge limit comes from the help center article on the affiliate badge.",
           "source": "https://systeme.io/pricing"
@@ -7377,7 +7600,10 @@
             "3 custom domains",
             "5 courses, 5 blogs, 5 websites",
             "10 email campaigns, 10 tags, 5 CRM pipelines",
-            "No evergreen webinars"
+            "No evergreen webinars",
+            "5 communities (unlimited members)",
+            "5 booking calendar event types",
+            "100 physical product variants"
           ],
           "note": "Billed annually it costs $170 a year (\"2 months free\" on the pricing page's annual toggle), which the annual order page shows as $14.17/month.",
           "source": "https://systeme.io/pricing"
@@ -7396,7 +7622,10 @@
             "10 custom domains",
             "20 courses, 20 blogs, 20 websites",
             "100 email campaigns, 100 tags, 20 CRM pipelines",
-            "10 evergreen webinars"
+            "10 evergreen webinars",
+            "20 communities (unlimited members)",
+            "20 booking calendar event types",
+            "250 physical product variants"
           ],
           "note": "Billed annually it costs $470 a year, which the annual order page shows as $39.17/month.",
           "source": "https://systeme.io/pricing"
@@ -7411,7 +7640,8 @@
           "limits": [
             "100 CRM pipelines",
             "Contacts listed as unlimited (plans API limit: 1,000,000)",
-            "Physical product variants listed as unlimited (plans API limit: 5,000)"
+            "Physical product variants listed as unlimited (plans API limit: 5,000)",
+            "Communities and booking calendar event types listed as unlimited"
           ],
           "note": "Billed annually it costs $970 a year. $970 ÷ 12 = $80.83/month, which the annual order page rounds to \"$80.9\". The pricing page calls contacts and physical product variants unlimited, but the plans API behind it caps this plan at 1,000,000 contacts and 5,000 product variants.",
           "source": "https://systeme.io/pricing"
@@ -7443,21 +7673,21 @@
           "label": "Card processing (Stripe standard US rate)",
           "display": "2.9% + 30¢ per successful domestic card charge",
           "kind": "percent-of-sales",
-          "source": "https://help.systeme.io/article/225-how-to-connect-your-stripe-account-to-systeme-io"
+          "source": "https://stripe.com/pricing"
         },
         {
           "id": "sms-via-twilio",
           "label": "SMS sending (through your own Twilio account)",
           "display": "Billed by Twilio at Twilio's rates",
           "kind": "other",
-          "source": "https://help.systeme.io/article/1709-invite-assistant-account"
+          "source": "https://help.systeme.io/article/4483-how-to-send-sms-messages-with-systeme-io"
         },
         {
           "id": "automatic-upgrade",
           "label": "Automatic upgrade when usage exceeds a paid plan's limits",
           "display": "Next plan's price for the rest of the billing period",
           "kind": "other",
-          "source": "https://systeme.io/webinarannual"
+          "source": "https://systeme.io/terms-and-conditions"
         }
       ],
       "scenarios": [
@@ -8427,6 +8657,206 @@
           "url": "https://help.systeme.io/article/166-how-to-contact-systeme-io-support",
           "label": "Systeme.io help center: contacting customer support",
           "checkedOn": "2026-12-02"
+        },
+        {
+          "url": "https://help.systeme.io/article/3756-how-to-add-shipping-costs-to-the-sale-of-a-physical-product",
+          "label": "Systeme.io help center: adding shipping fees to physical products",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/252-how-to-create-an-order-form-payment-page",
+          "label": "Systeme.io help center: creating an order form",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/how-to-manage-your-physical-products-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing physical products with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/1726-trigger-automation-rules-order-bump",
+          "label": "Systeme.io help center: automation rules for order bump buyers",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/352-how-to-add-the-order-summary-on-the-thank-you-page",
+          "label": "Systeme.io help center: order summary on the thank you page",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/629-how-to-share-a-newsletter",
+          "label": "Systeme.io help center: sharing a newsletter with another account",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/2289-how-to-share-a-campaign",
+          "label": "Systeme.io help center: sharing an email campaign with another account",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/1716-how-to-share-a-course",
+          "label": "Systeme.io help center: sharing a course with another account",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/1663-how-to-share-a-block",
+          "label": "Systeme.io help center: sharing a saved page block with another account",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/1335-how-to-use-the-email-editor",
+          "label": "Systeme.io help center: using the email editor (visual editor templates)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/templates",
+          "label": "Systeme.io template library, saved again (no prices or paid labels shown)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/4483-how-to-send-sms-messages-with-systeme-io",
+          "label": "Help center: sending SMS through Twilio (templates, sender types, Send SMS action, statistics), saved again",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/4477-how-to-integrate-your-twilio-account-with-systemeio",
+          "label": "Help center: connecting a Twilio account (SID and Auth Token)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/sms-marketing",
+          "label": "Systeme.io feature page: SMS marketing (with FAQ on cost and compliance)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/3957-how-to-use-the-booking-calendar-feature-on-systeme-io",
+          "label": "Systeme.io help center: booking calendar overview (events, availability, free and paid bookings)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/10270-how-to-set-up-your-calendar-events",
+          "label": "Systeme.io help center: setting up calendar events (individual and group events, round robin, Google Calendar sync, reminders)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/10271-how-to-set-your-calendar-events-availability",
+          "label": "Systeme.io help center: calendar global availability and time off",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/10272-how-to-manage-your-calendar-bookings",
+          "label": "Systeme.io help center: managing calendar bookings",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/10273-how-to-offer-free-calendar-bookings",
+          "label": "Systeme.io help center: offering free calendar bookings on a funnel page",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/10274-how-to-sell-your-calendar-bookings",
+          "label": "Systeme.io help center: selling calendar bookings on an order form",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/10603-how-to-reschedule-or-cancel-your-calendar-bookings",
+          "label": "Systeme.io help center: rescheduling or canceling calendar bookings",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/pricing",
+          "label": "Systeme.io pricing page, saved again to check the booking calendar rows (events per plan)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/category/model-context-protocol-mcp",
+          "label": "Systeme.io help center: Model Context Protocol (MCP) category, list of MCP articles",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/9489-how-to-use-systeme-ios-mcp",
+          "label": "Systeme.io help center: how to use the systeme.io MCP server (keys, supported actions, key limits)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11229-how-to-connect-your-systemeio-account-with-chatgpt-using-mcp-keys",
+          "label": "Systeme.io help center: connecting ChatGPT with MCP keys",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11230-how-to-connect-your-systemeio-account-with-claude-using-mcp-keys",
+          "label": "Systeme.io help center: connecting Claude with MCP keys",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11342-how-to-connect-your-systeme-io-account-to-chatgpt",
+          "label": "Systeme.io help center: connecting ChatGPT through the systeme.io app",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11331-how-to-manage-your-contacts-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing contacts and tags with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11407-how-to-manage-your-newsletters-and-email-campaigns-with-the-systemeio-mcp-server",
+          "label": "Systeme.io help center: managing newsletters and email campaigns with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11408-how-to-manage-your-funnels-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing funnels with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11412-how-to-manage-your-price-plans-and-coupons-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing price plans and coupons with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11414-how-to-manage-your-automation-rules-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing automation rules and workflows with the MCP server, saved again",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11425-how-to-manage-your-digital-products-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing digital products with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/how-to-manage-your-booking-calendar-with-the-systeme-io-mcp-server",
+          "label": "Systeme.io help center: managing the booking calendar with the MCP server",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/11415-how-to-use-ai-chat-in-systeme-io",
+          "label": "Systeme.io help center: the built-in AI assistant (all plans for help, Unlimited for account actions)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://developer.systeme.io/docs/mcp-server",
+          "label": "Systeme.io developer docs: MCP server overview, authentication and rate limits",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/mcp",
+          "label": "Systeme.io MCP server feature page",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/free-tools/ai-prompt-generator/",
+          "label": "Systeme.io free AI prompt generator (beta) for the Raw HTML element",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/friday",
+          "label": "Systeme.io Black Friday AI kits page (Claude prompts that build a sale)",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://systeme.io/pricing",
+          "label": "Systeme.io pricing page, saved again to check for AI or MCP rows",
+          "checkedOn": "2026-12-03"
         }
       ]
     },
