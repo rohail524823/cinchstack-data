@@ -3627,6 +3627,56 @@
           "url": "https://help.gohighlevel.com/support/solutions/articles/155000006443",
           "label": "HighLevel help center: Typeform actions and triggers in workflows",
           "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000958-industry-playbook-coaching-consultation-agency",
+          "label": "HighLevel help center: Industry Playbook - Coaching & Consultation Agency",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000955",
+          "label": "HighLevel help center: Industry Playbook: Dental Practice/Dentistry",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000000965",
+          "label": "HighLevel help center: Industry Playbook: Medical Practice",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005297",
+          "label": "HighLevel help center: Build a 5-star reputation and bring back patients (dental reviews and reactivation)",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005303",
+          "label": "HighLevel help center: Dental practice operations playbook",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000002744",
+          "label": "HighLevel help center: MedSpa service calendar setup guide",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005118",
+          "label": "HighLevel help center: Med spa guide to reputation management and review automation",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005121",
+          "label": "HighLevel help center: Spa Day, Every Day: med spa daily ops guide",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005117",
+          "label": "HighLevel help center: Never miss a lead again, even after hours (med spa)",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/48001079556",
+          "label": "HighLevel help center: Dentist Snapshot (template)",
+          "checkedOn": "2026-12-07"
         }
       ]
     },
@@ -8857,6 +8907,41 @@
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page, saved again to check for AI or MCP rows",
           "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://help.systeme.io/article/3730-which-links-are-not-allowed-in-emails-sent-from-systeme-io",
+          "label": "Systeme.io help center: which links are not allowed in emails (third-party links, rotating links, shortened links)",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.systeme.io/article/2923-why-do-my-emails-end-up-in-the-spam-folder",
+          "label": "Systeme.io help center: why emails end up in the spam folder",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.systeme.io/article/363-good-practices-for-deliverability",
+          "label": "Systeme.io help center: good practices for email deliverability",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.systeme.io/article/280-how-to-send-an-automatic-email-when-a-lead-subscribes",
+          "label": "Systeme.io help center: sending an automatic email when a lead subscribes (5 MB attachment limit)",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.systeme.io/article/1632-how-to-add-facebook-pixel-and-setup-events",
+          "label": "Systeme.io help center: adding the Facebook (Meta) Pixel and events",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.systeme.io/article/170-how-to-set-up-a-button",
+          "label": "Systeme.io help center: configuring a button (Open URL, Download file and other actions)",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://help.systeme.io/article/340-how-to-add-a-downloadable-file",
+          "label": "Systeme.io help center: adding a downloadable file to a page",
+          "checkedOn": "2026-12-07"
         }
       ]
     },
