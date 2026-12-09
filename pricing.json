@@ -5,8 +5,8 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "citation": "CinchStack, \"Software pricing dataset\", https://cinchstack.com/data/, licensed CC BY 4.0.",
   "currency": "USD",
-  "lastChecked": "2026-11-16",
-  "lastAutomatedCheck": "2026-11-30",
+  "lastChecked": "2026-12-09",
+  "lastAutomatedCheck": "2026-12-09",
   "notes": "Prices are US list prices as published on each vendor pricing page on the checkedOn date. monthly = price when billed month to month; annualMonthly = effective monthly price when billed yearly; null means not offered. Scenario totals are CinchStack estimates for the stated assumptions. Dates: checkedOn (per tool) and lastChecked (the newest of them) are when a record was last read in full against the vendor pages; automatedCheck.ranOn (per tool) and lastAutomatedCheck are when the weekly script last re-opened those pages and looked for the recorded prices, with status passed when all were still there.",
   "tools": [
     {
@@ -20,7 +20,7 @@
       "page": "https://cinchstack.com/tools/activecampaign/pricing/",
       "checkedOn": "2026-09-27",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -323,7 +323,7 @@
       "page": "https://cinchstack.com/tools/ahrefs/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -891,8 +891,8 @@
       "page": "https://cinchstack.com/tools/clickfunnels/pricing/",
       "checkedOn": "2026-09-27",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
-        "status": "not-checkable"
+        "ranOn": "2026-12-09",
+        "status": "passed"
       },
       "freeTier": {
         "exists": false,
@@ -1103,7 +1103,7 @@
       "page": "https://cinchstack.com/tools/clickup/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "not-checkable"
       },
       "freeTier": {
@@ -1482,7 +1482,7 @@
       "page": "https://cinchstack.com/tools/framer/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "not-checkable"
       },
       "freeTier": {
@@ -1816,7 +1816,7 @@
       "page": "https://cinchstack.com/tools/gohighlevel/pricing/",
       "checkedOn": "2026-11-16",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -1840,7 +1840,7 @@
             "3 sub-accounts (locations), per the pricing page's FAQ; the plan card stopped listing the cap by 16 November 2026",
             "Cannot rebill phone, email or AI usage to sub-accounts (rebilling starts on the $297 plan)",
             "Dedicated email IPs not available (Unlimited and Founder only)",
-            "API access covers standard endpoints only: HighLevel's API article, modified 13 November 2026, gives every plan OAuth 2.0 and Private Integration Tokens but restricts some endpoints, such as creating sub-accounts and enabling SaaS, to the $497 plan"
+            "API access covers standard endpoints only: HighLevel's API article, modified 13 November 2026 and edited again on 27 November 2026, gives every plan OAuth 2.0 and Private Integration Tokens but restricts some endpoints, such as creating sub-accounts and enabling SaaS, to the $497 plan"
           ],
           "note": "Yearly billing was $970 ($80.83/mo) when the pricing page last showed its annual toggle, on 26 September 2026; the page as saved on 16 November 2026 shows monthly prices only (see unverified). The plan card now reads 'For one business or a few clients'. HighLevel's FAQ also calls it 'Agency Starter' and describes it as 'perfect for a single business owner or a new agency'. Users are unlimited, so there is no per-seat charge.",
           "source": "https://www.gohighlevel.com/pricing"
@@ -3689,9 +3689,9 @@
       "website": "https://www.hubspot.com/",
       "pricingPage": "https://www.hubspot.com/pricing/marketing",
       "page": "https://cinchstack.com/tools/hubspot/pricing/",
-      "checkedOn": "2026-09-26",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -3738,7 +3738,7 @@
             "500 HubSpot Credits per month",
             "No marketing SMS (the SMS add-on is sold only with Professional or Enterprise)"
           ],
-          "note": "List price is $20 per Core Seat per month (HubSpot's Product & Services Catalog), payable month-to-month or annually, with no onboarding fee. HubSpot's calculator shows the same $20 list price on annual billing ($240 per seat per year, struck through). A limited-time offer for new customers currently cuts the seat price to $10 billed monthly or $7/month ($84/year) billed annually; HubSpot does not say how long the offer price lasts, and its terms allow fees to rise to list price at renewal. The Starter card on the Marketing pricing page describes 'essential marketing, sales, service, content, and data management software' at the same per-seat price as the Starter Customer Platform on HubSpot's CRM pricing page.",
+          "note": "List price is $20 per Core Seat per month (HubSpot's Product & Services Catalog), payable month-to-month or annually, with no onboarding fee. HubSpot's calculator shows the same $20 list price on annual billing ($240 per seat per year, struck through). A limited-time offer for new customers currently cuts the seat price to $10 billed monthly or $7/month ($84/year) billed annually; HubSpot does not say how long the offer price lasts, and its terms allow fees to rise to list price at renewal. The Starter card on the Marketing pricing page describes 'essential marketing, sales, service, content, and data management software' at the same per-seat price as the Starter card on HubSpot's CRM pricing page, which bundles Marketing, Sales, Service, Content and Data Hub Starter (that card was titled 'Starter Customer Platform' on 26 September 2026).",
           "source": "https://legal.hubspot.com/hubspot-product-and-services-catalog"
         },
         {
@@ -3930,7 +3930,7 @@
           "name": "HubSpot Credits, pay-as-you-go",
           "rate": 0.01,
           "unit": "per credit above the included monthly allotment",
-          "note": "Invoiced monthly in increments of 10 credits. Examples from HubSpot's rate sheet: 10 credits to personalize one email with the Nurture agent or to run one AI action in a workflow; 1,000 credits for one piece of content from the Content agent. Included credits reset monthly and don't roll over.",
+          "note": "Invoiced monthly in increments of 10 credits. Examples from HubSpot's rate sheet: 10 credits to personalize one email with the Nurture agent or to run one AI action in a workflow. The Content agent (Professional and Enterprise; on Starter only for existing HubSpot AEO customers) uses 300 credits for one landing page or email, 500 for one social media post or website page and 1,000 for one blog post; on 26 September 2026 the rate sheet listed 1,000 credits for one piece of content of any kind. Included credits reset monthly and don't roll over.",
           "source": "https://legal.hubspot.com/hubspot-product-and-services-catalog"
         }
       ],
@@ -4055,117 +4055,257 @@
         {
           "url": "https://www.hubspot.com/pricing/marketing",
           "label": "Marketing Hub pricing page (default Pay Annually view)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/marketing?term=monthly",
           "label": "Marketing Hub pricing page, Pay Monthly selected",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/marketing?term=monthly",
           "label": "Marketing Hub pricing page FAQ answers (contacts, send limits, seats, credits, onboarding)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog",
           "label": "HubSpot Product & Services Catalog (list prices, contact tiers, add-ons, limits, onboarding)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&term=monthly",
           "label": "Price calculator: Starter, 1 seat, 1,000 contacts, billed monthly",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&term=annual",
           "label": "Price calculator: Starter, 1 seat, 1,000 contacts, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&products=core-seats-starter_2&term=monthly&packs=CONTACTS_marketing-hub-starter_4000",
           "label": "Price calculator: Starter, 3 seats, 5,000 contacts, billed monthly",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&products=core-seats-starter_2&term=annual&packs=CONTACTS_marketing-hub-starter_4000",
           "label": "Price calculator: Starter, 3 seats, 5,000 contacts, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&products=core-seats-starter_7&term=monthly&packs=CONTACTS_marketing-hub-starter_24000",
           "label": "Price calculator: Starter, 8 seats, 25,000 contacts, billed monthly",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&term=monthly",
           "label": "Price calculator: Professional base, paid monthly on annual commitment",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&term=annual",
           "label": "Price calculator: Professional base, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=marketing-sms_1&term=monthly&packs=CONTACTS_marketing-hub-professional_5000",
           "label": "Price calculator: Professional, 3 seats, 7,000 contacts, SMS add-on, paid monthly",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=marketing-sms_1&term=annual&packs=CONTACTS_marketing-hub-professional_5000",
           "label": "Price calculator: Professional, 3 seats, 7,000 contacts, SMS add-on, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&term=monthly&packs=CONTACTS_marketing-hub-professional_25000",
           "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on, paid monthly",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&term=annual&packs=CONTACTS_marketing-hub-professional_25000",
           "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-enterprise_1&term=annual",
           "label": "Price calculator: Enterprise base, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://legal.hubspot.com/terms-of-service",
           "label": "HubSpot Customer Terms of Service (renewal, fee adjustments, downgrades)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://offers.hubspot.com/free-trial",
           "label": "HubSpot free trial page (Marketing Hub Professional)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/marketing?term=monthly&currencyCode=EUR",
           "label": "Marketing Hub pricing page in EUR",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/marketing?term=monthly&currencyCode=INR",
           "label": "Marketing Hub pricing page in INR",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/crm",
           "label": "Free tools and Starter Customer Platform pricing page",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&products=marketing-sms-limit-increase_4&term=annual&packs=CONTACTS_marketing-hub-professional_25000",
           "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on plus 4 SMS Limit Increase packs, billed annually",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&products=marketing-sms-limit-increase_4&term=monthly&packs=CONTACTS_marketing-hub-professional_25000",
           "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on plus 4 SMS Limit Increase packs, paid monthly",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/marketing",
+          "label": "Marketing Hub pricing page (default Pay Annually view), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/marketing?term=monthly",
+          "label": "Marketing Hub pricing page, Pay Monthly view, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/marketing?term=annual",
+          "label": "Marketing Hub pricing page FAQ answers expanded (contacts, send limits, seats, credits, onboarding, startup and nonprofit discounts), Pay Annually view, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog",
+          "label": "HubSpot Product & Services Catalog, pricing overview (seat prices, included credits, credit pricing and rate sheet) with the SMS message-segment FAQ expanded, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/products",
+          "label": "HubSpot Product & Services Catalog, Products page, with every Marketing Hub 'More information' dialog opened (contact tiers and rates, limits, onboarding), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/add-ons",
+          "label": "HubSpot Product & Services Catalog, Add-Ons and Capacity Packs page, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/free-tools",
+          "label": "HubSpot Product & Services Catalog, Free Tools page, with every 'More information' dialog opened (free-edition limits), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/technical-limits",
+          "label": "HubSpot Product & Services Catalog, Technical Limits page, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog/consulting-services",
+          "label": "HubSpot Product & Services Catalog, Consulting Services page (onboarding format and delivery period), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&term=monthly",
+          "label": "Price calculator: Starter, 1 seat, 1,000 contacts, billed monthly, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&term=annual",
+          "label": "Price calculator: Starter, 1 seat, 1,000 contacts, billed annually, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&products=core-seats-starter_2&term=monthly&packs=CONTACTS_marketing-hub-starter_4000",
+          "label": "Price calculator: Starter, 3 seats, 5,000 contacts, billed monthly, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&products=core-seats-starter_2&term=annual&packs=CONTACTS_marketing-hub-starter_4000",
+          "label": "Price calculator: Starter, 3 seats, 5,000 contacts, billed annually, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-starter_1&products=core-seats-starter_7&term=monthly&packs=CONTACTS_marketing-hub-starter_24000",
+          "label": "Price calculator: Starter, 8 seats, 25,000 contacts, billed monthly, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&term=monthly",
+          "label": "Price calculator: Professional base, paid monthly on annual commitment, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&term=annual",
+          "label": "Price calculator: Professional base, billed annually, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=marketing-sms_1&term=monthly&packs=CONTACTS_marketing-hub-professional_5000",
+          "label": "Price calculator: Professional, 3 seats, 7,000 contacts, SMS add-on, paid monthly, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=marketing-sms_1&term=annual&packs=CONTACTS_marketing-hub-professional_5000",
+          "label": "Price calculator: Professional, 3 seats, 7,000 contacts, SMS add-on, billed annually (bundle summary; the price breakdown did not open), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&term=monthly&packs=CONTACTS_marketing-hub-professional_25000",
+          "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on, paid monthly (bundle summary; the price breakdown did not open), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&term=annual&packs=CONTACTS_marketing-hub-professional_25000",
+          "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on, billed annually (bundle summary; the price breakdown did not open), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-enterprise_1&term=annual",
+          "label": "Price calculator: Enterprise base, billed annually, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://legal.hubspot.com/terms-of-service",
+          "label": "HubSpot Customer Terms of Service (renewal, fee adjustments, downgrades), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://offers.hubspot.com/free-trial",
+          "label": "HubSpot free trial page (Marketing Hub Professional), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/marketing?term=monthly&currencyCode=EUR",
+          "label": "Marketing Hub pricing page in EUR, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/marketing?term=monthly&currencyCode=INR",
+          "label": "Marketing Hub pricing page in INR, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/crm",
+          "label": "Free tools and Starter pricing page, with the three Starter FAQ answers expanded (branding, seat price, new-customer offer), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&products=marketing-sms-limit-increase_4&term=annual&packs=CONTACTS_marketing-hub-professional_25000",
+          "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on plus 4 SMS Limit Increase packs, billed annually, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.hubspot.com/pricing/bundle?products=marketing-hub-professional_1&products=core-seats-professional_5&products=marketing-sms_1&products=marketing-sms-limit-increase_4&term=monthly&packs=CONTACTS_marketing-hub-professional_25000",
+          "label": "Price calculator: Professional, 8 seats, 27,000 contacts, SMS add-on plus 4 SMS Limit Increase packs, paid monthly (bundle summary; the price breakdown did not open), recheck",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -4180,7 +4320,7 @@
       "page": "https://cinchstack.com/tools/kajabi/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -4476,7 +4616,7 @@
       "unverified": [
         "Kickstarter's month-to-month price and its contacts/products/websites/communities limits are not published on any page captured; only its annual price ($71/mo, $852/yr) was found, on a legacy checkout link not linked from Kajabi's current public pricing pages. A guessed monthly-checkout URL returned a Cloudflare block page rather than a price.",
         "Website Widgets add-on pricing is described only as \"multiple paid tier levels\" on Kajabi's help center; the actual dollar amounts appear to be shown in an image/table that the headless-browser text capture did not extract.",
-        "Expert Agents (AI chat agents) are still marked \"Coming soon\" on the live pricing and feature-comparison pages for every plan, yet a separate help-center article already publishes live per-agent pricing ($49-79/month); whether a new signup can actually buy an Expert Agent today could not be confirmed from a captured snapshot of the purchase flow itself.",
+        "Expert Agents (AI chat agents) are still marked \"Coming soon\" on the live pricing and feature-comparison pages for every plan, yet a separate help-center article already publishes live per-agent pricing ($49 a month, or $34.30 per agent when buying more than one, as re-read on 28 October 2026); whether a new signup can actually buy an Expert Agent today could not be confirmed from a captured snapshot of the purchase flow itself.",
         "Backstage's long-term pricing is explicitly unconfirmed by Kajabi itself: its help article calls Backstage a Beta feature and states \"Future entitlements and pricing are subject to change.\"",
         "Whether the $179/$249/$499 US list prices change for non-US billing addresses (beyond added tax) was not checked; only Kajabi Payments' processing fees are confirmed to vary by country (e.g. Australia's rates, captured separately)."
       ],
@@ -4644,7 +4784,7 @@
       "page": "https://cinchstack.com/tools/kit/pricing/",
       "checkedOn": "2026-09-27",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -4806,19 +4946,19 @@
       "website": "https://www.klaviyo.com/",
       "pricingPage": "https://www.klaviyo.com/pricing",
       "page": "https://cinchstack.com/tools/klaviyo/pricing/",
-      "checkedOn": "2026-10-06",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
         "exists": true,
-        "summary": "Free with no time limit while the account stays at or under 250 active profiles and 500 email sends per month; it also includes $5 of mobile-messaging usage and $5 of Composer AI usage per month. Going over 250 profiles blocks sending until you are back under the limit or upgrade; hitting the 500-email cap blocks email until the next month or an upgrade. Email support is included only for the first 60 days after sign-up, then Community and Help Center only."
+        "summary": "Free with no time limit while the account stays at or under 250 active profiles and 500 email sends per month. It also includes $5 of mobile-messaging usage and $10 of Composer AI usage per month, Social marketing and Customer Hub for 250 active profiles, Reviews for 50 orders a month, Customer Agent for 10 resolutions and Helpdesk for 10 tickets a month. Going over 250 profiles blocks sending until you are back under the limit or upgrade; hitting the 500-email cap stops sending until the next billing cycle or an upgrade. Email support is included only for the first 60 days after sign-up, then Community and Help Center only."
       },
       "trial": {
         "days": null,
         "cardRequired": null,
-        "summary": "No time-limited trial of the paid Email plan: Klaviyo offers a free-forever plan instead (250 active profiles, 500 emails/month). The pricing calculator labels the separate Customer Hub add-on 'FREE 30-DAY TRIAL'. Whether a payment card is needed at sign-up was not confirmed: the captured sign-up page shows only the first step (email and password), not the later 'Company' and 'About you' steps."
+        "summary": "No time-limited trial of the paid Email or Marketing plans: Klaviyo offers a free-forever plan instead (250 active profiles, 500 emails/month). The 'FREE 30-DAY TRIAL' label the calculator showed on the Customer Hub add-on in September and October 2026 no longer appears on the pricing page. Whether a payment card is needed at sign-up was not confirmed: the captured sign-up page shows only its first step ('Continue with Google' or an email address)."
       },
       "plans": [
         {
@@ -4831,8 +4971,10 @@
           "limits": [
             "Up to 250 active profiles",
             "500 email sends per month",
-            "$5 of mobile messaging (SMS/MMS) usage per month",
-            "$5 of Composer AI usage per month",
+            "$5 of mobile messaging (SMS, MMS, RCS, WhatsApp) usage per month",
+            "$10 of Composer AI usage per month",
+            "Social marketing and Customer Hub for 250 active profiles; Reviews for 50 orders per month",
+            "Customer Agent for 10 resolutions and Helpdesk for 10 tickets per month",
             "Full email support only for the first 60 days after signup"
           ],
           "note": "Stays free indefinitely as long as active profiles stay at or under 250 and monthly sends at or under 500.",
@@ -4849,7 +4991,7 @@
             "500 active profiles",
             "5,000 emails/month included"
           ],
-          "note": "Smallest paid Email tier. A time-limited promo shown at exactly this tier ('$19 off your first month of Klaviyo Email (500 profiles only)') cuts the first month to $1; $20/month is the recurring price. The pricing page offers no annual billing.",
+          "note": "Smallest paid Email tier; the pricing page offers no annual billing. The Email card lists starter allowances: $10 of Composer usage and $5 of mobile messages a month, Social marketing and Customer Hub for 250 active profiles, Reviews for 50 orders, Customer Agent for 10 resolutions and Helpdesk for 10 tickets a month. The first-month offer this tier carried in September and October 2026 was no longer shown on 9 December 2026.",
           "source": "https://www.klaviyo.com/pricing"
         },
         {
@@ -4863,7 +5005,7 @@
             "1,000 active profiles",
             "10,000 emails/month included"
           ],
-          "note": "Klaviyo's Email plan is priced by active-profile count on a continuous tier scale, not a small set of named plans. This is the price at exactly 1,000 active profiles, with no promo applied at this tier.",
+          "note": "Klaviyo's Email plan is priced by active-profile count on a continuous tier scale, not a small set of named plans. This is the price at exactly 1,000 active profiles.",
           "source": "https://www.klaviyo.com/pricing"
         },
         {
@@ -4909,6 +5051,22 @@
           "source": "https://www.klaviyo.com/pricing"
         },
         {
+          "id": "marketing-500",
+          "name": "Marketing (500 active profiles)",
+          "monthly": 25,
+          "annualMonthly": null,
+          "priceUnit": "per-month",
+          "seatsIncluded": null,
+          "limits": [
+            "500 active profiles",
+            "5,000 emails/month included",
+            "Social marketing and Customer Hub for all active profiles",
+            "Reviews with no order limit"
+          ],
+          "note": "New since our 6 October 2026 check: the Email plan plus Social marketing and Customer Hub for all active profiles and Reviews with no order limit, priced on the same active-profile tiers as Email. $25 a month at 500 profiles; the selector shows $40 at 1,000, $195 at 10,000, $885 at 50,000 and $1,045 at 60,000, with 'Talk to sales' above 150,000. The card also shows a limited-time first-month price for eligible accounts up to 5,000 active profiles; $25 is the recurring monthly price. No annual billing.",
+          "source": "https://www.klaviyo.com/pricing"
+        },
+        {
           "id": "email-enterprise",
           "name": "Email (150,000+ active profiles)",
           "monthly": null,
@@ -4918,7 +5076,7 @@
           "limits": [
             "150,000+ active profiles"
           ],
-          "note": "Above 150,000 active profiles the calculator shows 'Talk to sales' instead of a price. The Enterprise tab sells custom 'Klaviyo Standard' and 'Klaviyo Advanced' plans through sales only, with no published price.",
+          "note": "Above 150,000 active profiles the Email and Marketing plan selectors show 'Custom' and 'Talk to sales' instead of a price. The page's Custom plan ('For 150,000+ active profiles or several brands') is sold through sales only, with no published price.",
           "source": "https://www.klaviyo.com/pricing"
         }
       ],
@@ -4928,7 +5086,7 @@
           "name": "Composer (AI marketing agent add-on)",
           "price": 20,
           "unit": "per month, flat (layers onto any Email plan; not priced by active profiles)",
-          "note": "Every account also gets a smaller free Composer allotment automatically; this $20/month upgrade gives 4x that free allotment (help.klaviyo.com, source 22). Usage is metered in dynamic AI credits rather than a fixed action count — Klaviyo's own published ranges put 'Create a campaign' at $0.10–$10.00 and 'Analyze data' at $0.35–$0.90 per action (source 22). Unused credits expire at the end of each billing period.",
+          "note": "Every account gets a free Composer plan with $10 of capacity (1,000 credits) a month; this $20/month plan gives 2x that, and Klaviyo also sells $100 (10x) and $1,000 (100x) Composer plans (sources 25, 44). On 6 October 2026 the free allotment was $5 and the $20 plan gave 4x it. Usage is metered in AI credits rather than a fixed action count; Klaviyo's published estimates put 'Create a campaign' at $0.10–$10.00 and 'Analyze data' at $0.35–$0.90 per action (source 44). Unused paid-plan capacity expires at the end of each billing period. Since 16 November 2026 the free plan also has a weekly usage limit; paid plans do not.",
           "source": "https://www.klaviyo.com/pricing"
         },
         {
@@ -4936,23 +5094,23 @@
           "name": "Composer: additional usage (Flexible Overage)",
           "price": 10,
           "unit": "per 1,000 credits, charged once you exceed your Composer plan's monthly credit allotment",
-          "note": "Optional; only applies if you opt in to Flexible Overages. Klaviyo bills the full $10 at the time of use regardless of how much of the 1,000-credit increment you actually need, and repeated overages in one billing period each incur their own $10 charge. You can opt out and instead pause Composer until the next billing cycle.",
-          "source": "https://www.klaviyo.com/pricing"
+          "note": "Optional; only applies if you turn on Flexible overages. Each $10 increment adds 1,000 credits, Klaviyo charges the full $10 at the time of use regardless of how much of it you need, and repeated overages in one billing period each incur their own $10 charge. With the preference set to None, Composer stops at the plan limit until the next billing cycle (sources 36, 44).",
+          "source": "https://help.klaviyo.com/hc/en-us/articles/55587298026395"
         },
         {
           "id": "customer-hub",
           "name": "Customer Hub",
-          "price": 20,
-          "unit": "per month for up to 10,000 active profiles (rises with active-profile count above that)",
-          "note": "Klaviyo's help center: 'Customer Hub is priced based on your active profile count, starting at $20 per month for up to 10,000 active profiles' (source 14). On 6 October 2026 the pricing calculator showed the same $20 at every Customer Hub tier from 500 to 10,000 profiles, with no discount label and no higher list price (sources 2-4, 24). Until 30 September 2026 the calculator had shown that $20 as a 30%-off 'special introductory' price off a $30 list price; once the offer ended, $20 stayed as the price shown. Above 10,000 profiles the price rises with each tier: $21 at 10,500, $50 at 25,000, $86 at 50,000, $103 at 60,000 and $235 at 150,000, with 'Talk to sales' above 150,000 (sources 5, 6, 24). The calculator also labels Customer Hub 'FREE 30-DAY TRIAL'.",
-          "source": "https://help.klaviyo.com/hc/en-us/articles/115000976672"
+          "price": 4,
+          "unit": "per month at 500 active profiles, the calculator's smallest tier (rises with active-profile count)",
+          "note": "Priced by active-profile count on the same 50 tiers as Email: $4 at 500 profiles, $6 at 1,000, $20 at 5,000, $30 at 10,000, $123 at 50,000, $147 at 60,000 and $336 at 150,000, with 'Custom' above 150,000 (source 30). On 6 October 2026 the calculator showed $20 at every tier from 500 to 10,000 profiles (source 24). Klaviyo's help-center billing article, updated 8 November 2026, still says Customer Hub starts 'at $20 per month for up to 10,000 active profiles' (source 36); this record uses the pricing page's figures. The Free and Email plans include Customer Hub for 250 active profiles and the Marketing plan for all active profiles. Upgrades are prorated, and the plan moves up or down with active-profile count at the end of each billing cycle (sources 36, 45). The 'FREE 30-DAY TRIAL' label is no longer shown.",
+          "source": "https://www.klaviyo.com/pricing"
         },
         {
           "id": "social-marketing",
           "name": "Social Marketing",
-          "price": 50,
-          "unit": "per month for up to 10,000 active profiles, Social Marketing's smallest tier (rises with active-profile count above that)",
-          "note": "Social Marketing has its own coarser profile tiers, set by its own slider on the calculator: $50 at 10,000 profiles, $125 at 25,000, $200 at 50,000 and $300 at 150,000, with 'Talk to sales' above 150,000 (source 24). Its card reads 10,000 profiles while the Email slider is anywhere from 500 to 10,000 profiles, 50,000 profiles at the 50,000 Email setting, and 150,000 profiles at the 60,000 Email setting (sources 2-6). Until 30 September 2026 the calculator showed these as list prices cut 25% under 'special introductory pricing' ($38 at 10,000 profiles, $150 at 50,000, $225 at 150,000); on 6 October 2026 it showed the list prices with no discount.",
+          "price": 7,
+          "unit": "per month at 500 active profiles, the calculator's smallest tier (rises with active-profile count)",
+          "note": "Priced by active-profile count on the same 50 tiers as Email: $7 at 500 profiles, $10 at 1,000, $50 at 10,000, $125 at 25,000, $200 at 50,000, $221 at 60,000 and $300 at 150,000, with 'Custom' above 150,000 (source 30). On 6 October 2026 its smallest tier was 10,000 profiles at $50, so even a small account paid $50; the 10,000, 25,000, 50,000 and 150,000 prices are unchanged. The Free and Email plans include Social marketing for 250 active profiles and the Marketing plan for all active profiles.",
           "source": "https://www.klaviyo.com/pricing"
         },
         {
@@ -4960,7 +5118,7 @@
           "name": "Reviews",
           "price": 25,
           "unit": "per month for up to 250 orders/month (Shopify and WooCommerce stores only)",
-          "note": "Priced by monthly store order volume, not active profiles (source 14). Pricing above the 250-order tier shown by default on the calculator was not captured.",
+          "note": "Priced by monthly store order volume, not active profiles: $0 at 50 orders (the Free and Email plans include Reviews for 50 orders a month), $25 at 250, $90 at 1,000, $175 at 2,000, $300 at 3,500, $500 at 10,000, $750 at 15,000, $1,000 at 25,000, $1,500 at 50,000, $2,000 at 100,000 and $20,000 at 1,000,000 orders (source 30). Available only for Shopify and WooCommerce stores (source 36). The Marketing plan includes Reviews with no order limit.",
           "source": "https://www.klaviyo.com/pricing"
         },
         {
@@ -4968,7 +5126,7 @@
           "name": "Professional support package",
           "price": 500,
           "unit": "per month, starting price ('Contact sales' for an exact quote)",
-          "note": "Adds 2-24hr priority email response, weekend live chat during local business hours, one dedicated training session per year and a deliverability strategist on request, on top of the Standard support included with paid plans.",
+          "note": "Adds 2-24hr priority response times, extended live chat hours including weekends, one dedicated training session per year and a deliverability strategist on request, on top of the Standard support included with paid plans (24/7 email support with 4-48hr response times, live chat on weekdays).",
           "source": "https://www.klaviyo.com/pricing"
         },
         {
@@ -4976,7 +5134,7 @@
           "name": "Enterprise support package",
           "price": 1800,
           "unit": "per month, starting price ('Contact sales' for an exact quote)",
-          "note": "Adds 1–12hr priority email response, 24/7 weekend live chat, two dedicated training sessions per year, and a dedicated solutions architect plus deliverability team.",
+          "note": "Adds 1-12hr response times, 24/7 live chat including weekends, two dedicated training sessions per year, and a dedicated solutions architect plus deliverability team.",
           "source": "https://www.klaviyo.com/pricing"
         }
       ],
@@ -4984,9 +5142,9 @@
         {
           "id": "sms-us-toll-free",
           "name": "Outbound SMS — US, toll-free number",
-          "rate": 0.01,
-          "unit": "per SMS segment sent to a US recipient from a toll-free number (carrier fees included)",
-          "note": "The calculator shows '$0.01 + carrier fees* per send', with the footnote '*Price includes carrier fees where applicable'; Klaviyo's mobile-messaging FAQ confirms carrier fees are included in rates with no separate line item (source 19), and long messages are billed per segment (source 18). The calculator rounds to whole cents and did not say which Mobile Messaging subscription size this rate belongs to; Klaviyo says rates vary by country, channel, number type (toll-free vs short code) and plan size, with volume discounts on larger plans (source 19). SMS is sold through a prepaid monthly Mobile Messaging subscription, not pure pay-as-you-go. MMS, WhatsApp and RCS rates showed as $0.00 on the calculator and were not recorded (see unverified).",
+          "rate": 0.011,
+          "unit": "per SMS segment sent to a US recipient from a toll-free number, at the smallest Mobile Messaging plan sizes (carrier fees included)",
+          "note": "The pricing page's FAQ says US SMS 'starts at $0.011 per message from a toll-free number' and that carrier fees are already in the per-message price (source 27); SMS is billed per segment (source 40). The calculator's rate falls as the prepaid Mobile Messaging plan grows: $0.011 at 500 and 1,000 messages a month, $0.01 at 2,500, $0.009 at 5,000, $0.008 at 10,000 and 25,000, $0.007 from 50,000 to 250,000 and $0.006 at 500,000 and 1,000,000; from a US short code it runs from $0.009 down to $0.005 (source 31). On 6 October 2026 the calculator showed '$0.01 + carrier fees* per send' in whole cents. SMS is sold through a prepaid monthly Mobile Messaging plan, not pure pay-as-you-go, and every plan includes $5 of mobile messages a month. MMS, RCS and WhatsApp rates are not recorded (see unverified).",
           "source": "https://www.klaviyo.com/pricing"
         }
       ],
@@ -4994,7 +5152,7 @@
         {
           "id": "email-flex-overage",
           "label": "Email flexible-sending overage (optional)",
-          "display": "Variable — next tier's extra email capacity, billed once at your plan's per-email unit rate",
+          "display": "Variable: the extra email capacity of a tier that covers your sends, billed once at your plan's overage rate",
           "kind": "one-time",
           "source": "https://help.klaviyo.com/hc/en-us/articles/33136281415451"
         }
@@ -5050,13 +5208,12 @@
         }
       ],
       "unverified": [
-        "MMS, WhatsApp (marketing and transactional) and RCS (Basic and Single) per-message rates: the pricing calculator displayed all four at a literal $0.00 + carrier fees per send at every tier we checked, which we don't believe is the real rate (Klaviyo's own help center says MMS costs more to send than SMS). We could not get the calculator to render a non-zero, channel-specific number, so these were left out of the usage charges rather than record a figure we don't trust.",
-        "Reviews pricing above the 250-orders/month tier shown by default on the calculator (the Reviews card's orders slider was not swept).",
-        "Mobile Messaging's own subscription tiers and starting price: SMS is bought as a prepaid monthly Mobile Messaging plan, but Klaviyo's help articles give only example amounts ('$115 Mobile Messaging plan', a '$900/month plan'), and the calculator's Mobile messages card showed 'Monthly cost $40.00' without stating the message volume behind it, so no Mobile Messaging subscription price is listed among the add-ons.",
-        "Marketing Analytics (help center: starting at $100/month for up to 13,500 active profiles), Advanced Klaviyo Data Platform (help center example: $4,765/month for 1,000,000 profiles), Helpdesk (starting at $10/month for up to 50 tickets) and Customer Agent (starting at $50/month for up to 75 conversations) all have published starting prices in Klaviyo's help center, but this record is scoped to the Email/Marketing side of Klaviyo and does not verify or include these Service/Data-platform products as add-ons.",
+        "MMS, RCS (Basic and Single) and WhatsApp per-message rates: the pricing page now shows them but disagrees with itself. Its FAQ says US MMS starts at $0.02, Basic RCS at $0.012 and Single RCS at $0.018 per message, while the Mobile messages calculator's 'Add channel' menu lists MMS at $0.04, Basic RCS at $0.009 and Single RCS at $0.025, and the rates it shows change as channels are added to the plan. WhatsApp rates depend on message type and country (the calculator defaults WhatsApp to the United Kingdom). We left these channels out of the usage charges rather than pick one figure.",
+        "Mobile Messaging's plan sizes: SMS and the other mobile channels are bought as a prepaid monthly Mobile Messaging plan whose per-message rates fall as the plan grows. The calculator's 'Estimated mobile total' reads $15.00 for 500 or 1,000 US toll-free SMS a month, $35.00 at 2,500 and $70.00 at 5,000, and Klaviyo's billing article gives '$15 or $25' as example plan amounts, but neither publishes the full list of plan sizes, so no Mobile Messaging plan price is listed among the add-ons.",
+        "Klaviyo's Service, AI-agent and Data & Analytics products (Helpdesk, Customer Agent, Personalization and Advanced Klaviyo Data Platform) have their own sliders on the pricing page and starting prices in the help center, but this record is scoped to the Email/Marketing side of Klaviyo and does not verify or include them as add-ons.",
         "Whether a visitor with a genuine non-US geo-IP sees a different currency or price on klaviyo.com; see the regional note. Only US-locale/egress sessions were captured.",
         "Exact Professional and Enterprise support-package prices beyond the published 'starting at $500/month' and 'starting at $1,800/month' figures; both require 'Contact sales' for a final quote.",
-        "Whether a payment card is required to create a free account: the captured sign-up page shows only the first form step (email and password). Klaviyo's help center says no card is needed to start the free Composer plan, but that article is about Composer, not account sign-up.",
+        "Whether a payment card is required to create a free account: the captured sign-up page shows only its first step ('Continue with Google' or an email address). Klaviyo's help center says no credit card is needed to start the free Composer plan, but that article is about Composer, not account sign-up.",
         "What accounts that added Customer Hub or Social Marketing at the introductory prices before 09/30/2026 pay now: neither the pricing page nor the help center's billing article, both captured on 6 October 2026, says whether those subscriptions move to the current calculator prices or keep the old rate for a time."
       ],
       "sources": [
@@ -5184,6 +5341,111 @@
           "url": "https://www.klaviyo.com/pricing",
           "label": "Pricing page, 'Marketing' tab, Customer Hub card's active-profiles slider swept through all 50 positions (500 to 150,000+) and Social marketing card's slider through all 5 positions (10,000 to 150,000+), one line per position",
           "checkedOn": "2026-10-06"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, default view after Klaviyo's redesign: 'Marketing plans' cards (Free, Email $20, Marketing $25, Custom) with both selectors at 500 profiles, the 'Build your own plan' calculator at its defaults, professional-services cards and FAQ questions, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, default view with every collapsible panel opened (each card's 'What's included' list), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page FAQ, each of the 11 answers opened in turn (pricing overview, free plan, active profiles, text messaging and WhatsApp, annual billing, Email vs Marketing, overages, plan changes, Composer, payment), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, 'Marketing plans' section: Email and Marketing plan cards, each card's active-profiles selector swept through all 50 positions (500 to 150,000+), one line per position, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, 'Build your own plan': Email card's active-profiles slider swept through all 50 positions, with the Customer Hub, Social marketing and Personalization cards' prices at each position, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, 'Build your own plan': Customer Hub and Social marketing active-profiles sliders (50 positions each) and Reviews orders-per-month slider (16 positions) swept, one line per position, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, 'Build your own plan': Mobile messages card, US toll-free and US short-code SMS volume selector swept through all 11 positions, plus the 'Add channel' menu and each extra channel added, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/pricing",
+          "label": "Pricing page, 'Compare plans' table opened (Free, Email, Marketing and Custom columns), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/uk/pricing",
+          "label": "UK pricing page, default view, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/sign-up",
+          "label": "Sign-up page, first step, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.klaviyo.com/about",
+          "label": "About Klaviyo page, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/115000976672",
+          "label": "Help Center: How Klaviyo billing works (updated 8 November 2026), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/115005246968",
+          "label": "Help Center: Understanding active email profiles in Klaviyo, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/360050759151",
+          "label": "Help Center: Understanding how free and paid plans differ, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/33136281415451",
+          "label": "Help Center: FAQ: Feb 18 billing changes (flexible sending worked example), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/13502982552347",
+          "label": "Help Center: Understand Klaviyo's mobile messaging system, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/52952739755931",
+          "label": "Help Center: FAQ 7/13 Mobile Messaging Update (credits to dollar-based rates), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/1260805595309",
+          "label": "Help Center: How to downgrade to free, cancel a plan, or close your Klaviyo account, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/18745921973915",
+          "label": "Help Center: Understanding manual billing, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/55587298026395",
+          "label": "Help Center: How your Composer plan works ($20, $100 and $1,000 plans; $10 overage increments of 1,000 credits), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.klaviyo.com/hc/en-us/articles/8356575957275",
+          "label": "Help Center: How to add or change a billing plan (upgrade charges, proration, auto-upgrade default), recheck",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -5196,9 +5458,9 @@
       "website": "https://mailchimp.com/",
       "pricingPage": "https://mailchimp.com/pricing/marketing/",
       "page": "https://cinchstack.com/tools/mailchimp/pricing/",
-      "checkedOn": "2026-09-27",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -5258,9 +5520,9 @@
             "5 seats, 5 audiences, 4 roles",
             "Monthly email sends: 12x contacts",
             "Up to 200 Marketing Automation Flows",
-            "Maximum published self-serve tier: 100,000 contacts at $800/month (per Mailchimp's comparison page; not independently captured)"
+            "Maximum published self-serve tier: 100,000 contacts at $800/month (per Mailchimp's comparison page; the pricing page's 75,001-100,000 band shows the same $800/month)"
           ],
-          "note": "Price rises with contact count in Mailchimp's own bands: $20/month is the starting rate, for the 0-500 contacts band. Confirmed higher bands: $45/month at 501-1,500 contacts, $135/month at 5,001-10,000 contacts, $450/month at 40,001-50,000 contacts. The comparison page states Standard's own maximum published self-serve tier is 'Up to 100,000 contacts with our $800/mo tier' (not independently re-verified by selecting that exact band). A ~15%-off annual pre-pay price is shown only once the account reaches 10,000+ contacts, not at this plan's starting tier: $114.75/month effective at 5,001-10,000 contacts, $382.50/month effective at 40,001-50,000 contacts — so no annual monthly price is listed here rather than a starting-tier figure that doesn't exist on the page.",
+          "note": "Price rises with contact count in Mailchimp's own bands: $20/month is the starting rate, for the 0-500 contacts band. Confirmed higher bands: $45/month at 501-1,500 contacts, $135/month at 5,001-10,000 contacts, $450/month at 40,001-50,000 contacts. The comparison page states Standard's own maximum published self-serve tier is 'Up to 100,000 contacts with our $800/mo tier'; setting the pricing page's selector to the 75,001-100,000 band on 9 December 2026 showed Standard at $800/month ($680/month effective if paid annually). A ~15%-off annual pre-pay price is shown only once the account reaches 10,000+ contacts, not at this plan's starting tier: $114.75/month effective at 5,001-10,000 contacts, $382.50/month effective at 40,001-50,000 contacts — so no annual monthly price is listed here rather than a starting-tier figure that doesn't exist on the page.",
           "source": "https://mailchimp.com/pricing/marketing/"
         },
         {
@@ -5274,7 +5536,7 @@
             "No fixed published maximum contact count; comparison page says 'Contact us for a custom plan'",
             "Monthly email sends: 15x contacts"
           ],
-          "note": "The same $350/month ($297.50/month effective if paid annually) price was observed at the 0-500, 501-1,500 and 5,001-10,000 contacts bands alike; it rises to $815/month ($692.75/month effective annually) at the 40,001-50,000 contacts band. The exact breakpoint between 10,000 and 50,000 contacts where the price first rises above $350 was not captured (see unverified). Mailchimp's comparison page lists no fixed maximum for Premium: 'Contact us for a custom plan'.",
+          "note": "The same $350/month ($297.50/month effective if paid annually) price was observed at the 0-500, 501-1,500 and 5,001-10,000 contacts bands alike; it first rises at the very next band, to $465/month ($395.25/month effective annually) at 10,001-15,000 contacts (captured 9 December 2026), and reaches $815/month ($692.75/month effective annually) at the 40,001-50,000 contacts band. Mailchimp's comparison page lists no fixed maximum for Premium: 'Contact us for a custom plan'.",
           "source": "https://mailchimp.com/pricing/marketing/"
         }
       ],
@@ -5343,8 +5605,6 @@
         "Mailchimp's SMS/MMS add-on has no flat published per-message or per-credit rate on its pricing page, comparison page, or 'About SMS Marketing Credits' help article; the help article states credit cost 'varies based on sending country' and gives only a formula (contacts x sends/month x credit cost = credits needed) — the actual per-country credit-cost table is populated only inside a logged-in account. Not included in the add-on or usage charges.",
         "The Transactional Emails add-on is listed as 'Prices vary' (Premium/Standard) or 'Demo only' (Essentials/Free) on the comparison page, with no dollar figure given.",
         "The Pay As You Go plan (buy email credits without a recurring subscription, at mailchimp.com/pricing/pay-as-you-go/) exists but its per-credit or package price was not found on that page; pricing appears to require an account's Billing settings to view.",
-        "The exact contact-count breakpoint where Premium's price first rises above $350/month is somewhere between 10,000 and 50,000 contacts; only the endpoints ($350 at 10,000; $815 at 50,000) were captured, not the intermediate bands (10,001-15,000 through 30,001-40,000).",
-        "Standard's maximum published self-serve tier ('Up to 100,000 contacts with our $800/mo tier', per the comparison page) was not independently re-verified by selecting that exact contacts band.",
         "Whether Mailchimp's underlying list price (not just currency/display) actually differs by country or region was not tested; only the USD/US-locale price was captured. See regional.note.",
         "The exact per-contact or per-email overage rate charged when a plan's contact or send limit is exceeded is not published on the pages captured (see the other costs table)."
       ],
@@ -5352,32 +5612,72 @@
         {
           "url": "https://mailchimp.com/pricing/marketing/",
           "label": "Mailchimp Marketing pricing page, default view (0-500 contacts band)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://mailchimp.com/pricing/marketing/",
           "label": "Same page, contacts selector set to the 501-1,500 contacts band (covers 1,000 contacts)",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://mailchimp.com/pricing/marketing/",
           "label": "Same page, contacts selector set to the 5,001-10,000 contacts band (covers 10,000 contacts)",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://mailchimp.com/pricing/marketing/",
           "label": "Same page, contacts selector set to the 40,001-50,000 contacts band (covers 50,000 contacts)",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://mailchimp.com/pricing/marketing/compare-plans/",
           "label": "Mailchimp's plan-comparison page: Free plan's exact contact/send limit, seat/audience/role caps per plan, and each plan's maximum published contact tier",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://mailchimp.com/help/about-your-contacts/",
           "label": "Help center: About Your Contacts, which contact types count toward the monthly contact limit",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/",
+          "label": "Mailchimp Marketing pricing page, default view (0-500 contacts band), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/",
+          "label": "Same page, contacts selector set to the 501-1,500 contacts band (covers 1,000 contacts), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/",
+          "label": "Same page, contacts selector set to the 5,001-10,000 contacts band (covers 10,000 contacts), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/",
+          "label": "Same page, contacts selector set to the 40,001-50,000 contacts band (covers 50,000 contacts), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/compare-plans/",
+          "label": "Mailchimp's plan-comparison page: Free plan's exact contact/send limit, seat/audience/role caps per plan, and each plan's maximum published contact tier, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/help/about-your-contacts/",
+          "label": "Help center: About Your Contacts, which contact types count toward the monthly contact limit, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/",
+          "label": "Same page, contacts selector set to the 10,001-15,000 contacts band (the first band where Premium rises above $350)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://mailchimp.com/pricing/marketing/",
+          "label": "Same page, contacts selector set to the 75,001-100,000 contacts band (Standard's $800/month top self-serve tier)",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -5390,19 +5690,19 @@
       "website": "https://www.notion.com",
       "pricingPage": "https://www.notion.com/pricing",
       "page": "https://cinchstack.com/tools/notion/pricing/",
-      "checkedOn": "2026-09-27",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
         "exists": true,
-        "summary": "Free costs $0 per member/month. Pages and blocks are unlimited in a one-person workspace but become 'limited' once the workspace has 2 or more members, and Notion doesn't publish that cap. Free also limits file uploads to 5 MB each, page history to 7 days, external guests to 10 and charts to 1, and it includes only a 'Limited Trial' of Notion Agent, Meeting Notes and Research mode."
+        "summary": "Free costs $0 per seat/month. Its block storage is 'Limited' for every Free workspace, one-person workspaces included, and Notion doesn't publish the cap; at the cap you can still read and edit existing content but can't add new blocks. Free also limits file uploads to 5 MB each, total file storage to 512 MB, page history to 7 days, external guests to 10 and charts to 1, and its Notion AI runs on a 'Limited Trial' of Standard credits."
       },
       "trial": {
         "days": null,
         "cardRequired": null,
-        "summary": "The pricing page doesn't mention a free trial of the paid Plus or Business plans. The Free and Plus plan cards list a 'Trial of Notion AI', and the comparison table marks Notion Agent, Meeting Notes and Research mode as 'Limited Trial' on those two plans. Custom Agents are 'Free to try, then $10 per 1,000 monthly Notion credits.' The page gives no length or usage cap for any of these trials."
+        "summary": "The pricing page doesn't mention a free trial of the paid Plus or Business plans. The Free and Plus plan cards list a 'Trial of Notion AI', and the comparison table gives both plans a 'Limited Trial' of Standard credits (the credits Notion Agent uses when Notion picks the model) and no Select credits. The page gives no length or credit amount for that trial."
       },
       "plans": [
         {
@@ -5413,12 +5713,14 @@
           "priceUnit": "per-seat-month",
           "seatsIncluded": null,
           "limits": [
-            "Unlimited pages/blocks for a single member; 'limited' once the workspace has 2+ members (exact cap not published)",
+            "Block storage 'Limited' for every Free workspace, one-person workspaces included (cap not published); at the cap, existing blocks can still be read and edited but no new ones added",
             "File uploads up to 5 MB each",
+            "512 MB total file storage",
             "7-day page history",
             "Up to 10 external guests",
             "1 chart",
-            "1 notion.site domain"
+            "1 notion.site domain",
+            "Notion AI on a 'Limited Trial' of Standard credits; no Select credits"
           ],
           "note": "'For individuals to organize personal projects and life.'",
           "source": "https://www.notion.com/pricing"
@@ -5431,14 +5733,15 @@
           "priceUnit": "per-seat-month",
           "seatsIncluded": null,
           "limits": [
+            "File uploads up to 5 GB each",
+            "256 GB total file storage, plus 5 GB per added seat",
             "30-day page history",
-            "Unlimited external guests",
-            "Unlimited file uploads",
-            "Notion Agent, Meeting Notes and Research mode are 'Limited Trial' only",
-            "No Custom Agents or Workers",
+            "No external-guest cap shown (a checkmark in the guest-limit row, where Free shows 10)",
+            "Notion AI on a 'Limited Trial' of Standard credits; no Select credits",
+            "No Custom Agents, Workers or Enterprise Search",
             "No SAML SSO or private teamspaces"
           ],
-          "note": "'For small teams and professionals to work together.' $12/member/month billed monthly (Pay monthly view), $10/member/month billed yearly (default Pay yearly view).",
+          "note": "'For small teams and professionals to work together.' $12/seat/month billed monthly (Pay monthly view), $10/seat/month billed yearly (default Pay yearly view).",
           "source": "https://www.notion.com/pricing"
         },
         {
@@ -5449,10 +5752,13 @@
           "priceUnit": "per-seat-month",
           "seatsIncluded": null,
           "limits": [
+            "1,500 Standard and 500 Select AI credits per seat each month; they reset monthly, don't roll over and can't be pooled, and work that needs more pauses unless an owner lets members use Notion credits",
+            "File uploads up to 5 GB each",
+            "512 GB total file storage, plus 10 GB per added seat",
             "90-day page history",
-            "Unlimited external guests"
+            "No external-guest cap shown (a checkmark in the guest-limit row)"
           ],
-          "note": "'For growing businesses to streamline teamwork'; marked 'Recommended' on the pricing page. $24/member/month billed monthly (Pay monthly view), $20/member/month billed yearly (default Pay yearly view).",
+          "note": "'For growing businesses to streamline teamwork'; marked 'Recommended' on the pricing page. $24/seat/month billed monthly (Pay monthly view), $20/seat/month billed yearly (default Pay yearly view).",
           "source": "https://www.notion.com/pricing"
         },
         {
@@ -5463,7 +5769,7 @@
           "priceUnit": "custom",
           "seatsIncluded": null,
           "limits": [
-            "Unlimited page history"
+            "Page history, file storage and Standard and Select credit amounts are all 'Custom'"
           ],
           "note": "'For organizations to operate with scalability, control, and security.' Custom quote via 'Contact Sales'.",
           "source": "https://www.notion.com/pricing"
@@ -5473,19 +5779,27 @@
       "usage": [
         {
           "id": "notion-credits",
-          "name": "Notion credits (Custom Agents and Workers, Business and Enterprise only)",
+          "name": "Notion credits bought monthly (Business and Enterprise on monthly billing)",
           "rate": 10,
           "unit": "per 1,000 Notion credits per month",
-          "note": "The pricing page's Custom Agents callout says 'Free to try, then $10 per 1,000 monthly Notion credits.' The comparison table offers Custom Agents and Workers (Beta) only on Business and Enterprise, both marked 'Requires Notion credits'; Free and Plus don't have them. The page doesn't say how many credits the free trial includes or how many credits a typical agent run uses.",
-          "source": "https://www.notion.com/pricing"
+          "note": "Notion's help article 'What are Notion credits?' prices monthly credits at $10 per 1,000, billed monthly with the subscription; they reset each month and unused credits don't carry over. Notion credits are an add-on for Business and Enterprise only, shared across the workspace, and pay for workspace-funded Custom Agents, Workers, high credit consumption models and AI use beyond each member's included Standard and Select credits. The pricing page no longer prints a credit price; it says only that admins can purchase Notion credits. Neither page says how many credits a Custom Agent run uses.",
+          "source": "https://www.notion.com/help/what-are-notion-credits"
+        },
+        {
+          "id": "notion-credits-annual",
+          "name": "Notion credits bought yearly (Business and Enterprise on yearly billing)",
+          "rate": 13,
+          "unit": "per 1,000 Notion credits, paid upfront for the subscription year",
+          "note": "The same help article prices annual credits at $13 per 1,000, paid upfront in one payment, usable any time in the subscription year and expiring unused at renewal. When billing is managed in-product, workspaces on yearly plans buy annual credits and workspaces on monthly plans buy monthly ones. Subscriptions billed through the Apple App Store or Google Play can't buy credits.",
+          "source": "https://www.notion.com/help/what-are-notion-credits"
         }
       ],
       "extraCosts": [
         {
           "id": "custom-domain",
           "label": "Custom domain for a Notion site",
-          "display": "Priced per domain; amount not shown on the pricing page",
-          "kind": "other",
+          "display": "$10 a month per domain billed monthly, or $8 a month per domain billed yearly",
+          "kind": "monthly",
           "source": "https://www.notion.com/pricing"
         }
       ],
@@ -5493,7 +5807,7 @@
         {
           "size": "solo",
           "label": "Solo: 1 seat",
-          "assumptions": "Organize layer, solo = 1 seat. In a one-person workspace Free's pages and blocks are 'Unlimited for individuals', so the 2+ member limit doesn't apply. Free has no charge, so there is no billing cycle to choose.",
+          "assumptions": "Organize layer, solo = 1 seat. Free has no charge, so there is no billing cycle to choose. Free's block storage is 'Limited' even in a one-person workspace and Notion doesn't publish the cap, so a solo user can start on Free but can't know when new blocks will stop being allowed and Plus becomes necessary.",
           "plan": "free",
           "billing": "monthly",
           "monthly": 0,
@@ -5504,12 +5818,12 @@
               "amount": 0
             }
           ],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "size": "small",
           "label": "Small team: 5 seats",
-          "assumptions": "Organize layer, small = 5 seats. Free's pages and blocks become 'limited' once a workspace has 2+ members, and Notion doesn't publish the cap, so a 5-person team is priced on Plus, the cheapest paid plan with unlimited blocks. Month-to-month: 5 × $12/member = $60.",
+          "assumptions": "Organize layer, small = 5 seats. Free's block storage is 'Limited' and Notion doesn't publish the cap, so a 5-person team is priced on Plus, the cheapest plan whose block storage isn't marked limited. Month-to-month: 5 × $12/member = $60.",
           "plan": "plus",
           "billing": "monthly",
           "monthly": 60,
@@ -5525,7 +5839,7 @@
         {
           "size": "growing",
           "label": "Growing team: 15 seats",
-          "assumptions": "Organize layer, growing = 15 seats. Plus has no published seat cap and unlimited pages, blocks, file uploads and guests, so no plan limit forces a move to Business at 15 people. Month-to-month: 15 × $12/member = $180.",
+          "assumptions": "Organize layer, growing = 15 seats. Plus has no published seat cap, its block storage isn't marked limited, no external-guest cap is shown, and its file storage grows with seats (256 GB plus 5 GB per added seat), so no plan limit forces a move to Business at 15 people. Month-to-month: 15 × $12/member = $180.",
           "plan": "plus",
           "billing": "monthly",
           "monthly": 180,
@@ -5540,10 +5854,11 @@
         }
       ],
       "unverified": [
-        "Free's exact page/block cap once a workspace has 2 or more members isn't given as a number on the pricing page (it only says 'limited').",
-        "How many Notion credits the Custom Agents free trial includes, and how many credits a typical agent task uses, isn't stated on the pricing page, so a monthly credit bill can't be estimated.",
-        "The 'Trial of Notion AI' on Free and Plus has no stated length or usage cap on the pricing page.",
-        "The price of a custom domain for a Notion site ('Pay per domain') isn't shown on the pricing page.",
+        "Free's block storage cap isn't given as a number on the pricing page (it only says 'Limited'), and it now applies to one-person workspaces too, so how long a solo user can stay on Free can't be predicted.",
+        "How many Notion credits a Custom Agent run uses isn't stated on the pricing page or the two help articles saved. 'Manage your AI credits' estimates 5, 10 and 25 credits for a simple, medium and complex task on Auto and says actual use varies, so a monthly Notion credit bill can't be estimated.",
+        "The 'Limited Trial' of Standard credits on Free and Plus has no stated length or credit amount on the pricing page.",
+        "The comparison table now marks external guests, charts and block storage on Plus, Business and Enterprise with a checkmark rather than the word 'Unlimited' it showed in September 2026; we read the checkmark as no published cap.",
+        "The file-storage figures '256 GB + 5 GB / added seat' (Plus) and '512 GB + 10 GB / added seat' (Business) don't say whether the first seat counts as an added seat.",
         "Prices outside a US locale and in currencies other than USD were not checked, although the page has a currency selector."
       ],
       "sources": [
@@ -5566,6 +5881,41 @@
           "url": "https://www.notion.com/pricing",
           "label": "Notion pricing page 'Plans and features' comparison table, extracted from the page DOM with each cell kept in its Free/Plus/Business/Enterprise column",
           "checkedOn": "2026-09-27"
+        },
+        {
+          "url": "https://www.notion.com/pricing",
+          "label": "Notion pricing page, default view (Pay yearly selected): plan cards (Free $0, Plus $10, Business $20 per seat/month, Enterprise custom), comparison table, Notion Credits callout, FAQ questions, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.notion.com/pricing",
+          "label": "Notion pricing page with 'Pay monthly' selected (Plus $12, Business $24 per seat/month), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.notion.com/pricing",
+          "label": "Notion pricing FAQ accordions expanded: how pricing is calculated, charges when adding members, adding and removing members, how paid seats are counted, plan changes, cancellation, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.notion.com/pricing",
+          "label": "Notion pricing FAQ accordions expanded: how AI credits work, what a block is, the Free plan's block storage limit, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.notion.com/pricing",
+          "label": "Notion pricing page 'Plans and features' comparison table, extracted from the page DOM with each cell kept in its Free/Plus/Business/Enterprise column, plus each feature's hover tooltip (including the custom-domain price), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.notion.com/help/what-are-notion-credits",
+          "label": "Notion Help Center, 'What are Notion credits?': monthly credits $10 per 1,000, annual credits $13 per 1,000, Business and Enterprise only",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.notion.com/help/manage-your-ai-credits",
+          "label": "Notion Help Center, 'Manage your AI credits': 1,500 Standard and 500 Select credits per member a month on Business and Enterprise, no rollover, estimated credits per task",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -5580,7 +5930,7 @@
       "page": "https://cinchstack.com/tools/pipedrive/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -5951,9 +6301,9 @@
       "website": "https://seranking.com/",
       "pricingPage": "https://seranking.com/subscription.html",
       "page": "https://cinchstack.com/tools/se-ranking/pricing/",
-      "checkedOn": "2026-09-26",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -5963,7 +6313,7 @@
       "trial": {
         "days": 14,
         "cardRequired": false,
-        "summary": "14-day free trial, no credit card required. Trial limits: 10 projects, 3 manager seats, 750 tracked keywords/day, 20 AI prompts/day, AI competitive research for up to 3 domains, 50,000 data-export rows, and access to the Agency Pack and AI Search add-ons during the trial. Extra-limit purchases (more keywords, seats, locations) and MCP access are not available on trial. Continuing past 14 days requires subscribing."
+        "summary": "14-day free trial, no credit card required. Trial limits per SE Ranking's Account and project settings FAQ as re-read on 9 December 2026: 5 projects (10 in the 26 September 2026 capture; the pricing page's own FAQ still says up to 10), 3 manager seats including the account owner, 750 tracked keywords/day, 20 AI prompts/day across 5 LLMs, AI competitive research for up to 3 domains, 100,000 API credits, and access to the Agency Pack and AI Search add-ons during the trial. Not available on trial: data export and historical data in Competitive, Keyword & Backlink Research, keyword database expansion, additional client seats and extra-limit purchases (more keywords, seats, locations). Continuing past 14 days requires subscribing."
       },
       "plans": [
         {
@@ -5976,8 +6326,8 @@
           "limits": [
             "10 projects",
             "1 manager seat (the administrator) included",
-            "2,000 keywords tracked daily (default keyword-tracking tier) & 100 AI prompts tracked daily",
-            "5 domains in GEO/AI competitive research",
+            "2,000 keywords tracked daily (default keyword-tracking tier)",
+            "AI visibility tracking (SE Visible): 25 prompts daily across 5 AI engines, 1 SE Visible project, 1 location per project, unlimited SE Visible users",
             "250,000 pages/month in Website Audit (max 250,000 pages per project)",
             "25,000 API credits/month & MCP access",
             "50,000 data-export rows",
@@ -5985,7 +6335,7 @@
             "6 months of historical data",
             "3 Local Marketing Plus locations included"
           ],
-          "note": "Pitched as 'SEO + GEO for marketing teams with repeatable delivery.' Both the monthly ($129) and annual-equivalent ($103.20, i.e. 20% off) prices are shown together on the pricing page's default view (source 1); the page's Monthly-only toggle shows $129/mo alone (source 0). An extra manager seat costs $20/month; buying more tracked keywords starts from $22.40/month (see the add-ons table).",
+          "note": "Pitched as 'For teams with focused SEO work and repeatable delivery.' Both the monthly ($129) and annual-equivalent ($103.20, i.e. 20% off) prices are shown together on the pricing page's default view (sources 1 and 14); the page's Monthly-only toggle shows $129/mo alone (source 15). An extra manager seat costs $20/month; buying more tracked keywords starts from $22.40/month (see the add-ons table). On 26 September 2026 the plan card listed 100 AI prompts tracked daily and 5 domains in GEO research; on 9 December 2026 it lists AI visibility tracking at 25 prompts daily across 5 AI engines, which the Compare plans table files under 'SE Visible limits for GEO' (source 16).",
           "source": "https://seranking.com/subscription.html"
         },
         {
@@ -5998,8 +6348,8 @@
           "limits": [
             "30 projects",
             "3 manager seats included",
-            "5,000 keywords tracked daily (default keyword-tracking tier) & 250 AI prompts tracked daily",
-            "15 domains in GEO/AI competitive research",
+            "5,000 keywords tracked daily (default keyword-tracking tier)",
+            "AI visibility tracking (SE Visible): 25 prompts daily across 5 AI engines, 1 SE Visible project, 1 location per project, unlimited SE Visible users",
             "2,000,000 pages/month in Website Audit (max 1,000,000 pages per project)",
             "100,000 API credits/month & MCP access",
             "100,000 data-export rows",
@@ -6007,7 +6357,7 @@
             "All-time historical data",
             "3 Local Marketing Plus locations included"
           ],
-          "note": "Pitched as 'Automation and collaboration for multi-client SEO + GEO.' Both the monthly ($279) and annual-equivalent ($223.20, i.e. 20% off) prices are shown together on the pricing page's default view (source 1); the page's Monthly-only toggle shows $279/mo alone (source 0). An extra manager seat costs $20/month; buying more tracked keywords starts from $32/month (see the add-ons table).",
+          "note": "Pitched as 'For teams scaling SEO delivery, automation & collaboration.' Both the monthly ($279) and annual-equivalent ($223.20, i.e. 20% off) prices are shown together on the pricing page's default view (sources 1 and 14); the page's Monthly-only toggle shows $279/mo alone (source 15). An extra manager seat costs $20/month; buying more tracked keywords starts from $32/month (see the add-ons table). On 26 September 2026 the plan card listed 250 AI prompts tracked daily and 15 domains in GEO research; on 9 December 2026 it lists AI visibility tracking at 25 prompts daily across 5 AI engines, the same as Core (source 16).",
           "source": "https://seranking.com/subscription.html"
         },
         {
@@ -6061,18 +6411,34 @@
         },
         {
           "id": "ai-search-addon",
-          "name": "AI Search Add-on (200 checks/month)",
+          "name": "AI Search Add-on (200 checks/month), existing buyers only",
           "price": 89,
-          "unit": "per month for 200 AI-visibility checks (1 check = 1 prompt tracked on 1 AI platform)",
-          "note": "$71.20/month if billed annually (20% off), per the pricing page (source 1). Higher tiers per SE Ranking's AI Search Add-on help article (source 9): 450 checks/month for $179/mo ($143.20/mo annual), 1,000 checks/month for $345/mo ($276/mo annual); custom volume pricing above 1,000 checks/month via SE Ranking's sales team.",
+          "unit": "per month for 200 AI-visibility checks (1 check = 1 prompt tracked on 1 AI platform); only for accounts that bought it before 29 October 2026",
+          "note": "Closed to new buyers: SE Ranking's AI Search Add-on help article, re-read on 9 December 2026, says the add-on is available only to accounts that purchased it before 29 October 2026, and that anyone who bought SE Ranking on or after that date tracks AI visibility in SE Visible instead (source 25); the add-on no longer appears on the pricing page (source 14). Prices in the article are unchanged: $71.20/month if billed annually (20% off); 450 checks/month for $179/mo ($143.20/mo annual), 1,000 checks/month for $345/mo ($276/mo annual); custom volume pricing above 1,000 checks/month via SE Ranking's sales team. The article now lists four supported AI engines (AI Overviews, AI Mode, ChatGPT, Gemini); on 26 September 2026 it also listed Perplexity.",
           "source": "https://help.seranking.com/hc/en-us/articles/22120452776476-AI-Search-Add-on"
         },
         {
           "id": "api-addon",
           "name": "API Add-on",
           "price": 45,
-          "unit": "per month, billed annually only, for 3,000,000 API credits/month",
-          "note": "Adds Backlinks API, Domain Analysis API, Keyword Research API, AI Search API and Website Audit API access beyond a plan's included API credits (25K/mo on Core, 100K/mo on Growth).",
+          "unit": "per month on annual billing, for 3,000,000 API credits/month",
+          "note": "Adds Backlinks API, Domain Analysis API, Keyword Research API, AI Search API and Website Audit API access beyond a plan's included API credits (25K/mo on Core, 100K/mo on Growth). On 26 September 2026 the card said 'Annual billing only' under both toggles; on 9 December 2026 it says 'Annual billing' and shows a struck-through $48 beside the $45 (source 14), and the Monthly toggle switches the card to smaller monthly-billed tiers instead (see the monthly API add-on row).",
+          "source": "https://seranking.com/subscription.html"
+        },
+        {
+          "id": "api-addon-monthly",
+          "name": "API Add-on, monthly billing (150K credits)",
+          "price": 29,
+          "unit": "per month, billed monthly, for 150,000 API credits/month (smallest monthly tier)",
+          "note": "Shown when the pricing page's Monthly toggle is on (source 15); not offered on 26 September 2026, when the API card said 'Annual billing only' under both toggles. Larger monthly tiers: 1,000,000 credits for $186/month (source 18) and 5,000,000 credits for $694/month (source 19). The page does not say which plans it can be added to.",
+          "source": "https://seranking.com/subscription.html"
+        },
+        {
+          "id": "se-visible",
+          "name": "AI Visibility (SE Visible)",
+          "price": 71,
+          "unit": "per month, 'from' price for 75 prompts; annual or monthly billing",
+          "note": "Shown on the pricing page under 'Extend SE Ranking into social and your own tools', at the same 'From $71' under both toggles (sources 14 and 15): 75 prompts, daily tracking across AI Overviews, AI Mode, Gemini, ChatGPT, Copilot 'and more', unlimited users and unlimited competitor research in SE Ranking. SE Ranking's AI Search Add-on article points accounts that bought SE Ranking on or after 29 October 2026 to SE Visible for AI-visibility tracking (source 25). The page does not say which billing term the $71 assumes, what period the 75 prompts cover, or whether a Core or Growth plan is required.",
           "source": "https://seranking.com/subscription.html"
         },
         {
@@ -6165,78 +6531,177 @@
         "'Extra keywords: from $22.40' (Core) and 'from $32' (Growth) on the Compare plans table are 'starting from' prices for the smallest purchasable keyword block; like the seat add-on, this figure did not change between the page's Monthly and Annually toggle states, and no price for larger keyword blocks is published anywhere we captured.",
         "SE Ranking's pricing page lists the Agency Pack with '30 projects, 30 client seats', while its own Agency Pack Help Center article describes Client Seats as 'Invite up to 10 specialists.' We could not confirm which figure is current.",
         "Enterprise has no published list price, seat count or keyword allowance; the 'up to 5 seats' and 5,000-keyword purchase block figures come only from Help Center articles that group Enterprise with Core/Growth, not from the pricing or Compare-plans page itself.",
-        "Legacy Essential, Pro and Business plans (retired for new subscribers after SE Ranking's October 2024 pricing overhaul) have no current published prices anywhere on the site; only their seat counts (1/3/5) and keyword-purchase blocks (100/500/1000) survive in Help Center articles for existing subscribers. No price for these legacy plans is recorded because none is published."
+        "Legacy Essential, Pro and Business plans (retired for new subscribers after SE Ranking's October 2024 pricing overhaul) have no current published prices anywhere on the site; only their seat counts (1/3/5) and keyword-purchase blocks (100/500/1000) survive in Help Center articles for existing subscribers. No price for these legacy plans is recorded because none is published.",
+        "Trial projects: SE Ranking's Account and project settings FAQ, re-read on 9 December 2026, lists 5 projects per trial account (10 on 26 September 2026), while the pricing page's own FAQ still says the trial includes 'up to 10 projects'. The same article no longer lists MCP access among the features unavailable on trial, but does not say it is included either.",
+        "The API add-on card under the Annually toggle shows a struck-through price beside the live one ($48 beside $45 for 3M credits, and $186 beside $149 for 12M credits). The page does not say what the struck-through figure is; it is not the monthly-billing price of the same tier, because monthly billing offers different credit tiers (150K, 1M, 5M).",
+        "AI Visibility (SE Visible) is shown 'From $71' per month for 75 prompts with 'Annual or monthly billing', unchanged under both toggles; the page does not say which billing term the $71 assumes, whether the 75 prompts are per day or per month, or whether it can be bought without a Core or Growth plan.",
+        "The pricing page and its Compare plans table no longer show an AI competitive research domain limit for Core and Growth (5 and 15 domains on 26 September 2026); whether that research is still capped, and whether accounts that subscribed before 29 October 2026 keep their earlier 100 or 250 daily AI prompts, is not stated."
       ],
       "sources": [
         {
           "url": "https://seranking.com/subscription.html",
-          "label": "Pricing page, Monthly billing toggle (Core $129, Growth $279, add-ons)",
+          "label": "Pricing page, Monthly billing toggle (Core $129, Growth $279, add-ons), as captured 26 September 2026; the add-on cards changed by 9 December 2026 (see the 9 December captures)",
           "checkedOn": "2026-09-26"
         },
         {
           "url": "https://seranking.com/subscription.html",
           "label": "Pricing page, default view showing both Annual and Monthly prices together (Core $103.20/$129, Growth $223.20/$279, Enterprise, Agency Pack $69, API add-on $45)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://seranking.com/subscription.html",
           "label": "Compare plans table (Annually toggle) — Extra Manager Seats, Extra keywords, Extra articles, Extra locations starting prices",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://seranking.com/subscription.html",
           "label": "Compare plans table (Monthly toggle) — same add-on starting prices, confirmed unchanged by the toggle",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/16332687022108-Users-FAQ",
           "label": "Help Center — Users FAQ (extra seats $20/month per user)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/16332574701852-User-seats-and-how-they-work",
           "label": "Help Center — User seats and how they work (seat counts per plan, incl. legacy plans)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/18503246465692-How-to-purchase-additional-keywords",
           "label": "Help Center — How to purchase additional keywords (block sizes per plan, incl. legacy plans)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/16332687136924-Payment-and-billing-details-FAQ",
           "label": "Help Center — Payment and billing details FAQ (legacy plans, Solo Plan, VAT, Stripe-only payments)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/16332657221276-Account-and-project-settings-FAQ",
-          "label": "Help Center — Account and project settings FAQ (14-day trial limits in detail)",
+          "label": "Help Center — Account and project settings FAQ (14-day trial limits in detail), as captured 26 September 2026; the trial table changed by 9 December 2026 (see the 9 December capture)",
           "checkedOn": "2026-09-26"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/22120452776476-AI-Search-Add-on",
-          "label": "Help Center — AI Search Add-on (pricing tiers: 200/450/1000 checks per month)",
+          "label": "Help Center — AI Search Add-on (pricing tiers: 200/450/1000 checks per month), as captured 26 September 2026; by 9 December 2026 the article limits the add-on to accounts that bought it before 29 October 2026 (see the 9 December capture)",
           "checkedOn": "2026-09-26"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/16333590268572-Agency-Pack-Overview",
           "label": "Help Center — Agency Pack Overview (features, annual-only billing, client-seat count)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://seranking.com/de/subscription.html",
           "label": "Pricing page, German locale (regional USD price check)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://seranking.com/about-us.html",
           "label": "About page (founding year 2013, legal entity, hubs)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.seranking.com/hc/en-us/articles/18508323416092-Local-Marketing-Plans",
           "label": "Help Center — Local Marketing Plans (locations included per plan)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Pricing page, default view showing both Annual and Monthly prices (Core $103.20/$129, Growth $223.20/$279, 25 AI prompts daily on both, Enterprise, Agency Pack $69, API add-on $45 on annual billing, AI Visibility from $71)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Pricing page, Monthly billing toggle (Core $129, Growth $279, API add-on $29 for 150K credits on monthly billing)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Compare plans table (Annually toggle): extra seat, keyword, article and location starting prices, SE Visible limits for GEO",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Compare plans table (Monthly toggle): same add-on starting prices, unchanged by the toggle",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Pricing page, Monthly toggle, API add-on with the 1M-credit tier selected ($186)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Pricing page, Monthly toggle, API add-on with the 5M-credit tier selected ($694)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/16332687022108-Users-FAQ",
+          "label": "Help Center — Users FAQ (extra seats $20/month per user)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/16332574701852-User-seats-and-how-they-work",
+          "label": "Help Center — User seats and how they work (seat counts per plan)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/18503246465692-How-to-purchase-additional-keywords",
+          "label": "Help Center — How to purchase additional keywords (block sizes per plan, separate billing cycle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/16332687136924-Payment-and-billing-details-FAQ",
+          "label": "Help Center — Payment and billing details FAQ (legacy plans, Solo Plan, VAT, Stripe-only payments)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/16332657221276-Account-and-project-settings-FAQ",
+          "label": "Help Center — Account and project settings FAQ (14-day trial limits: 5 projects, 3 seats, 750 keywords a day)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/22120452776476-AI-Search-Add-on",
+          "label": "Help Center — AI Search Add-on (only for accounts that bought it before 29 October 2026; tiers of 200/450/1000 checks per month)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/16333590268572-Agency-Pack-Overview",
+          "label": "Help Center — Agency Pack Overview (features, annual-only billing, client-seat count)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/18508323416092-Local-Marketing-Plans",
+          "label": "Help Center — Local Marketing Plans (locations included per plan)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/de/subscription.html",
+          "label": "Pricing page, German locale (regional USD price check)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/about-us.html",
+          "label": "About page (founding year 2013, legal entity)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/16332561445404-Purchasing-a-subscription-plan",
+          "label": "Help Center — Purchasing a subscription plan (account data deleted if not renewed within 60 days)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.seranking.com/hc/en-us/articles/24117303618716-How-to-cancel-your-SE-Ranking-subscription",
+          "label": "Help Center — How to cancel your SE Ranking subscription (access to the end of the paid period, projects kept 60 days)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://seranking.com/subscription.html",
+          "label": "Pricing page, Annually toggle, API add-on with the 12M-credit tier selected ($149, with a struck-through $186)",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -6249,9 +6714,9 @@
       "website": "https://www.semrush.com/",
       "pricingPage": "https://www.semrush.com/prices/",
       "page": "https://cinchstack.com/tools/semrush/pricing/",
-      "checkedOn": "2026-09-26",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -6631,158 +7096,299 @@
         "We could not confirm whether new customers can still buy SEO Toolkit Guru or Business. A Semrush KB article lists them at $249.95 and $499.95 a month, but the public pricing page does not show them and no captured page gives their annual prices.",
         "Free trial on Advanced: the pricing page shows no 'Try for free' button for Advanced, while Semrush's KB says the 7-day trial covers every SEO + AI Search plan. Not tested at checkout.",
         "Additional-user prices under annual billing: the comparison table shows the same $45/$80/$100 per user under both toggles, but we did not see whether the annual checkout charges users per month or upfront for the year.",
-        "Local Toolkit Business (20+ locations) and Traffic & Market Custom are sales-quoted. Their prices were not captured."
+        "Local Toolkit Business (20+ locations) and Traffic & Market Custom are sales-quoted. Their prices were not captured.",
+        "Whether buyers outside the US are charged in US dollars. The pricing page FAQ that said 'All prices are in US dollars.' was gone by 9 December 2026, and we read the page from a US locale only."
       ],
       "sources": [
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
           "label": "Semrush pricing page, SEO + AI Search (default annual toggle, as first captured)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
           "label": "Semrush pricing page, annual toggle, full plan comparison expanded",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
           "label": "Semrush pricing page, monthly toggle, full plan comparison expanded",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
           "label": "Semrush pricing page FAQ: Can I use Semrush for free?",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
           "label": "Semrush pricing page FAQ: Am I charged when I enter my credit card?",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
-          "label": "Semrush pricing page FAQ: What is the pricing currency?",
+          "label": "Semrush pricing page FAQ: What is the pricing currency? (no longer on the page on 9 December 2026)",
           "checkedOn": "2026-09-26"
         },
         {
           "url": "https://www.semrush.com/pricing/seo-ai-search/",
           "label": "Semrush pricing page FAQ: What payment methods do you accept?",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/ai/",
           "label": "AI Visibility Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/ai/",
           "label": "AI Visibility Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/local/",
           "label": "Local Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/local/",
           "label": "Local Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/content/",
           "label": "Content Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/content/",
           "label": "Content Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/traffic-and-market/",
           "label": "Traffic & Market Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/traffic-and-market/",
           "label": "Traffic & Market Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/social/",
           "label": "Social Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/social/",
           "label": "Social Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/advertising/",
           "label": "Advertising Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/advertising/",
           "label": "Advertising Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/pr/",
           "label": "AI PR Toolkit pricing (annual toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/pricing/pr/",
           "label": "AI PR Toolkit pricing (monthly toggle)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1011-subscriptions",
           "label": "Semrush KB: Subscriptions and Toolkits (plans, users, trials, FAQ answers expanded)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1409-user-management",
           "label": "Semrush KB: User Management (additional user prices)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1493-ai-visibility-toolkit",
           "label": "Semrush KB: AI Visibility Toolkit (price, per-user license, extra domains and prompts)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1547-seo-toolkit-pricing-and-plans",
           "label": "Semrush KB: SEO Toolkit Pricing and Plans (Pro, Guru, Business)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1013-billing-faq",
           "label": "Semrush KB: Billing FAQ (annual billing, add-on proration, card authorization)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/semrush-free-trial/",
           "label": "Semrush free trial page (How does the free trial work?)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/company/legal/refund-policy/",
           "label": "Semrush Cancellation and Refund Policy",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1611-local-toolkit-pricing-and-plans",
           "label": "Semrush KB: Local Toolkit Pricing and Plans",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.semrush.com/kb/1536-content-toolkit-pricing-and-plans",
           "label": "Semrush KB: Content Toolkit Pricing and Limits",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/seo-ai-search/",
+          "label": "Semrush pricing page, SEO + AI Search (default annual toggle, as first loaded)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/seo-ai-search/",
+          "label": "Semrush pricing page, annual toggle, full plan comparison expanded",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/seo-ai-search/",
+          "label": "Semrush pricing page, monthly toggle, full plan comparison expanded",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/seo-ai-search/",
+          "label": "Semrush pricing page FAQ answers: free use, card check, payment methods, refunds",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/ai/",
+          "label": "AI Visibility Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/ai/",
+          "label": "AI Visibility Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/local/",
+          "label": "Local Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/local/",
+          "label": "Local Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/content/",
+          "label": "Content Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/content/",
+          "label": "Content Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/traffic-and-market/",
+          "label": "Traffic & Market Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/traffic-and-market/",
+          "label": "Traffic & Market Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/social/",
+          "label": "Social Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/social/",
+          "label": "Social Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/advertising/",
+          "label": "Advertising Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/advertising/",
+          "label": "Advertising Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/pr/",
+          "label": "AI PR Toolkit pricing (annual toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/pricing/pr/",
+          "label": "AI PR Toolkit pricing (monthly toggle)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18180311-subscriptions-and-toolkits",
+          "label": "Semrush help center: Subscriptions and Toolkits (plans, users, trials, FAQ answers expanded)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18183613-user-management",
+          "label": "Semrush help center: User Management (additional user prices, FAQ answers expanded)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18624126-ai-visibility",
+          "label": "Semrush help center: AI Visibility Toolkit (price, per-user license, extra domains and prompts)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18184146-seo-toolkit-pricing-and-plans",
+          "label": "Semrush help center: SEO Toolkit Pricing and Plans (Pro, Guru, Business)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18180322-billing-faq",
+          "label": "Semrush help center: Billing FAQ (payment methods, annual billing, add-on proration, card authorization)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18180322-billing-faq",
+          "label": "Semrush help center: Billing FAQ, failed transactions (virtual cards not accepted)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/semrush-free-trial/",
+          "label": "Semrush free trial page (How does the free trial work?)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/company/legal/refund-policy/",
+          "label": "Semrush Cancellation and Refund Policy",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18624160-local-toolkit-pricing-and-plans",
+          "label": "Semrush help center: Local Toolkit Pricing and Plans",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.semrush.com/knowledge-base/en/articles/18184123-content-toolkit-pricing-and-plans",
+          "label": "Semrush help center: Content Toolkit Pricing and Limits",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -6795,14 +7401,14 @@
       "website": "https://www.shopify.com",
       "pricingPage": "https://www.shopify.com/pricing",
       "page": "https://cinchstack.com/tools/shopify/pricing/",
-      "checkedOn": "2026-09-26",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
         "exists": true,
-        "summary": "The Agentic plan costs $0/mo but only puts your products in Shopify Catalog for AI chat channels and the Shop channel. You can build an online store on it but not publish it or take orders through its checkout, and Shopify Payments or third-party transaction fees apply to sales made through Shopify's direct checkout. There is no free plan for running a public online store."
+        "summary": "The Agentic plan costs $0/mo but only puts your products in Shopify Catalog for AI chat channels and the Shop channel. You can build an online store on it but not publish it or take orders through its checkout, and Shopify Payments or third-party transaction fees apply to sales made through Shopify's agentic checkout in AI channels. There is no free plan for running a public online store."
       },
       "trial": {
         "days": 3,
@@ -6833,7 +7439,7 @@
           "priceUnit": "per-month",
           "seatsIncluded": null,
           "limits": [
-            "0 staff accounts (store owner only; collaborators and POS-only staff don't count)",
+            "0 staff accounts (store owner only; collaborators and POS-only staff don't count, but POS-only staff can log in only at locations on POS Pro)",
             "No third-party carrier-calculated shipping",
             "10 inventory locations",
             "Up to 3 B2B catalogs"
@@ -6845,7 +7451,7 @@
           "id": "grow",
           "name": "Grow",
           "monthly": 105,
-          "annualMonthly": 79,
+          "annualMonthly": 89,
           "priceUnit": "per-month",
           "seatsIncluded": null,
           "limits": [
@@ -6861,7 +7467,7 @@
           "id": "advanced",
           "name": "Advanced",
           "monthly": 399,
-          "annualMonthly": 299,
+          "annualMonthly": 359,
           "priceUnit": "per-month",
           "seatsIncluded": null,
           "limits": [
@@ -6876,15 +7482,15 @@
           "id": "plus",
           "name": "Plus",
           "monthly": null,
-          "annualMonthly": 2500,
+          "annualMonthly": 2300,
           "priceUnit": "per-month",
           "seatsIncluded": null,
           "limits": [
             "1- or 3-year term; no month-to-month option",
-            "Card rates vary by country; Shopify says to contact sales for current rates"
+            "Prices beyond the advertised starting price, including the 1-year term, are not published; Shopify says to contact it for Plus pricing"
           ],
-          "note": "Requires a 1-year term at $2,500/mo or a 3-year term at $2,300/mo (the advertised starting price), per the Plus pricing FAQ. More complex, higher-volume businesses pay a variable platform fee based on revenue instead (quote from sales). The card rate, staff, POS Pro, expansion-store and B2B figures in highlights come from the main pricing page's comparison table (sources[0]), not the Plus FAQ.",
-          "source": "https://www.shopify.com/plus/pricing"
+          "note": "Sold only on a 1- or 3-year term. The pricing page shows Plus 'from $2,300/mo' and the What is Shopify? page shows $2,300 a month billed yearly on a 3-year term (sources[32]); that advertised starting price is the figure listed here. On 26 September 2026 Shopify's Plus pricing page also listed a 1-year term at $2,500/mo and a variable platform fee based on revenue for more complex, higher-volume businesses; that page now redirects to the main pricing page, so neither could be re-checked, and Shopify's help center says to contact Shopify for Plus pricing. The card rate, staff, POS Pro, expansion-store and B2B figures in highlights come from the main pricing page's comparison table.",
+          "source": "https://www.shopify.com/pricing"
         }
       ],
       "addOns": [
@@ -6911,7 +7517,7 @@
           "name": "Shopify Messaging marketing emails beyond the free allowance",
           "rate": 1,
           "unit": "per 1,000 emails after the first 10,000 free each month (up to 300,000)",
-          "note": "10,000 emails a month are free on Basic, Grow, Advanced and Plus; unused emails don't carry over. Abandoned checkout automations are always free.",
+          "note": "10,000 emails a month are free on Basic, Grow, Advanced and Plus; unused emails don't carry over. Abandoned checkout emails are always free and don't count toward the allowance.",
           "source": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing"
         },
         {
@@ -7022,7 +7628,14 @@
           "label": "Shopify transaction fee with a third-party payment provider, Plus",
           "display": "0.2% of each order",
           "kind": "percent-of-sales",
-          "source": "https://www.shopify.com/plus/pricing"
+          "source": "https://www.shopify.com/pricing"
+        },
+        {
+          "id": "shopify-tax-fee",
+          "label": "Shopify Tax per-order fee (US store)",
+          "display": "0.35% of each order Shopify Tax calculates tax on (0.25% on Plus), after the first $100,000 in sales, capped at $0.99 an order",
+          "kind": "percent-of-sales",
+          "source": "https://help.shopify.com/en/manual/taxes/shopify-tax/pricing"
         },
         {
           "id": "marketplace-sync",
@@ -7036,7 +7649,7 @@
         {
           "size": "solo",
           "label": "Solo store owner, $3,000/mo in sales",
-          "assumptions": "1 person, the store owner, so Basic's lack of staff accounts doesn't matter. $3,000/mo of online sales paid through Shopify Payments, so Shopify adds no transaction fee; assumes no orders are paid with gift cards or store credit, which stores created on or after May 12, 2025 pay the third-party fee on. Card processing is not summed: at Basic's 2.9% + 30¢ online rate it is about $87 on $3,000 plus 30¢ per order. Themes and apps are excluded.",
+          "assumptions": "1 person, the store owner, so Basic's lack of staff accounts doesn't matter. $3,000/mo of online sales paid through Shopify Payments, so Shopify adds no transaction fee; assumes no orders are paid with gift cards or store credit, which stores created on or after May 12, 2025 pay the third-party fee on. Card processing is not summed: at Basic's 2.9% + 30¢ online rate it is about $87 on $3,000 plus 30¢ per order. Shopify Tax's per-order fee is not summed either: it starts only once a store's sales pass $100,000. Themes and apps are excluded.",
           "plan": "basic",
           "billing": "monthly",
           "monthly": 39,
@@ -7056,7 +7669,7 @@
         {
           "size": "small",
           "label": "Small team, $30,000/mo in sales, 3 staff accounts",
-          "assumptions": "5 people, 3 of whom need their own Shopify admin login. Basic allows no staff accounts, so Grow (up to 5) is the cheapest plan that fits. $30,000/mo of online sales through Shopify Payments, so no Shopify transaction fee; assumes no orders are paid with gift cards or store credit, which stores created on or after May 12, 2025 pay the third-party fee on. Card processing is not summed: at Grow's 2.7% + 30¢ online rate it is about $810 on $30,000 plus 30¢ per order. Themes and apps are excluded.",
+          "assumptions": "5 people, 3 of whom need their own Shopify admin login. Basic allows no staff accounts, so Grow (up to 5) is the cheapest plan that fits. $30,000/mo of online sales through Shopify Payments, so no Shopify transaction fee; assumes no orders are paid with gift cards or store credit, which stores created on or after May 12, 2025 pay the third-party fee on. Card processing is not summed: at Grow's 2.7% + 30¢ online rate it is about $810 on $30,000 plus 30¢ per order. Shopify Tax's per-order fee is not summed either: past the first $100,000 in sales it adds 0.35% of each order Shopify Tax calculates tax on (at most $0.99 an order), only in the states where the store collects sales tax. Themes and apps are excluded.",
           "plan": "grow",
           "billing": "monthly",
           "monthly": 105,
@@ -7076,7 +7689,7 @@
         {
           "size": "growing",
           "label": "Growing store, $150,000/mo in sales, 8 staff accounts",
-          "assumptions": "15 people, 8 of whom need their own Shopify admin login. Grow caps staff accounts at 5, so Advanced (up to 15) is required. $150,000/mo of online sales through Shopify Payments, so no Shopify transaction fee; assumes no orders are paid with gift cards or store credit, which stores created on or after May 12, 2025 pay the third-party fee on. Card processing is not summed: at Advanced's 2.5% + 30¢ online rate it is about $3,750 on $150,000 plus 30¢ per order. Themes and apps are excluded.",
+          "assumptions": "15 people, 8 of whom need their own Shopify admin login. Grow caps staff accounts at 5, so Advanced (up to 15) is required. $150,000/mo of online sales through Shopify Payments, so no Shopify transaction fee; assumes no orders are paid with gift cards or store credit, which stores created on or after May 12, 2025 pay the third-party fee on. Card processing is not summed: at Advanced's 2.5% + 30¢ online rate it is about $3,750 on $150,000 plus 30¢ per order. Shopify Tax's per-order fee is not summed either: past the first $100,000 in sales it adds 0.35% of each order Shopify Tax calculates tax on (at most $0.99 an order), only in the states where the store collects sales tax. Themes and apps are excluded.",
           "plan": "advanced",
           "billing": "monthly",
           "monthly": 399,
@@ -7095,13 +7708,17 @@
         }
       ],
       "unverified": [
-        "Starter plan price: Shopify's current pricing page no longer lists Starter, shopify.com/starter now redirects to the free-trial offer, and the help center says Starter isn't available to new stores. No captured Shopify page shows its price, so it is not listed.",
+        "Starter plan price: Shopify's current pricing page no longer lists Starter, shopify.com/starter still redirects to the free-trial offer, and the help center says Starter isn't available to new stores. No captured Shopify page shows its price, so it is not listed.",
         "Retail plan price: the plan is closed to new stores and no captured Shopify page shows its price.",
         "The monthly fee for adding carrier-calculated shipping to a Grow plan billed monthly is not published; the help center only says it costs an additional monthly fee.",
         "The Advanced tax platform is marked as an add-on on every plan, with no price on the pricing page.",
-        "Shopify Plus: the variable platform fee for complex businesses is quote-only, non-US card rates require contacting sales, and Shopify's pages differ on how the Plus term is paid (the pricing page's comparison table puts 'Starts at $2,300 USD/mo' in its Pay monthly row and marks Pay yearly as not included, while shopify.com/about shows $2,300 'billed yearly' on a 3-year term). We list the 1-year term price in the annual column because every Plus option carries at least a 1-year commitment. The terms behind the pricing page's 'Try for $399' Plus button were not captured.",
+        "Shopify Plus: shopify.com/plus/pricing now redirects to the main pricing page, so the 1-year term price ($2,500/mo on 26 September 2026), the quote-only variable platform fee for complex businesses and the Plus page's statement that card rates vary by country could not be re-checked on 9 December 2026; the help center says to contact Shopify for Plus pricing. Shopify's pages still differ on how the term is paid: the pricing page's comparison table puts 'Starts at $2,300 USD/mo' in its Pay monthly row and marks Pay yearly as not included, while the What is Shopify? page shows $2,300 'billed yearly' on a 3-year term. We list $2,300 in the annual column because every Plus option carries at least a 1-year commitment. The terms behind the pricing page's 'Try for $399' Plus button were not captured.",
+        "Plus third-party fee waiver: on 26 September 2026 the Plus pricing FAQ and the help center said Plus stores whose only payment provider is Shopify Payments pay no third-party transaction fees, including on gift cards and store credit. On 9 December 2026 both help center fee articles no longer say so and the Plus FAQ is gone, so the record no longer states the waiver.",
+        "Shopify Rewards on Plus: the help center still lists $10,000 or $15,000 credit caps for Plus through self-serve enrollment, but on 9 December 2026 the pricing page's comparison table marks Rewards as not included on Plus, where on 26 September 2026 it showed up to $15,000.",
         "The pricing page does not define which cards count as premium cards for the higher online rate.",
-        "Domain registration and paid theme prices vary and were not captured."
+        "Fees for having US sales tax managed by Shopify ('Tax managed by Shopify', listed on every plan in the comparison table) were not captured; the Shopify Tax pricing article points to a separate page for them.",
+        "Domain registration and paid theme prices vary and were not captured.",
+        "On 9 December 2026 one load of the US pricing page (an FAQ capture, re-taken and replaced) still showed Grow at $79 and Advanced at $299 billed yearly in both the plan cards and the comparison table, while every other load, the What is Shopify? page and the Pay monthly view showed $89 and $359. Shopify may still have been rolling the change out, so a visitor could briefly see the old yearly prices."
       ],
       "sources": [
         {
@@ -7243,6 +7860,131 @@
           "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features",
           "label": "Shopify Help Center: Plan features (index of current and legacy plans)",
           "checkedOn": "2026-09-26"
+        },
+        {
+          "url": "https://www.shopify.com/pricing",
+          "label": "Shopify pricing page (default Pay yearly view, with full plan comparison table), recheck: Grow $89 and Advanced $359 billed yearly",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.shopify.com/pricing",
+          "label": "Shopify pricing page with the billing switch flipped to Pay monthly, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.shopify.com/pricing",
+          "label": "Shopify pricing page FAQ, answers expanded (cost, cancellation, fees, countries, AI, domains, hosting), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.shopify.com/pricing",
+          "label": "Shopify pricing page plan comparison table, with included / not-included icons read from their labels, recheck (new tax rows; Rewards marked not included on Plus)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.shopify.com/about",
+          "label": "What is Shopify? (plan cards, Plus from $2,300 billed yearly on a 3-year term, and trial terms), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing (plan cards, in-person rates, POS Pro), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview",
+          "label": "Shopify Help Center: Fees and billing for Shopify pricing plans (formerly Pricing plans and billing overview), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+          "label": "Shopify Help Center: Third-party transaction fees on Shopify bills, recheck (PayPal Express Checkout conditions added; Plus waiver sentence removed)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/your-account/users/users-plan-requirements",
+          "label": "Shopify Help Center: Maximum number of users for each pricing plan, recheck (POS-only staff need a POS Pro location on Basic)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/basic-shopify-plan",
+          "label": "Shopify Help Center: Shopify Basic plan, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/grow-plan",
+          "label": "Shopify Help Center: Shopify Grow plan, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-advanced-plan",
+          "label": "Shopify Help Center: Shopify Advanced plan, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-agentic-plan",
+          "label": "Shopify Help Center: Shopify Agentic plan, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-starter-plan",
+          "label": "Shopify Help Center: Shopify Starter plan (closed to new stores), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-retail-plan",
+          "label": "Shopify Help Center: Shopify Retail plan (closed to new stores), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.shopify.com/starter",
+          "label": "shopify.com/starter (still redirects to the free-trial offer page), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/local-pricing",
+          "label": "Shopify Help Center: Local pricing for Shopify subscription plans, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/your-account/manage-billing/offers",
+          "label": "Shopify Help Center: Shopify promotions and offers (Shopify Rewards credits), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/your-account/manage-billing/managing-your-bills/billing-plan-changes",
+          "label": "Shopify Help Center: Managing Shopify billing plan changes, recheck (yearly-to-monthly switch now in Settings > Plan)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/choosing-a-plan",
+          "label": "Shopify Help Center: Choosing the right Shopify plan (break-even estimates), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/third-party-carrier-calculated-shipping",
+          "label": "Shopify Help Center: Third-party carrier-calculated shipping, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/email/pricing",
+          "label": "Shopify Help Center: Shopify Messaging email pricing, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/sms/pricing",
+          "label": "Shopify Help Center: Pricing and billing for Shopify Messaging SMS marketing campaigns, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features",
+          "label": "Shopify Help Center: Shopify plan features (index of current and legacy plans), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/taxes/shopify-tax/pricing",
+          "label": "Shopify Help Center: Shopify Tax pricing (free sales threshold, per-order fee and caps)",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -7257,7 +7999,7 @@
       "page": "https://cinchstack.com/tools/squarespace/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -7596,9 +8338,9 @@
       "website": "https://systeme.io",
       "pricingPage": "https://systeme.io/pricing",
       "page": "https://cinchstack.com/tools/systeme-io/pricing/",
-      "checkedOn": "2026-09-26",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -7821,52 +8563,52 @@
         {
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page (monthly billing, default view)",
-          "checkedOn": "2026-11-06"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page, saved again to look for offers (none shown)",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/startupannual",
           "label": "Startup annual order page, saved again ($170 a year)",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page with the Annual billing toggle switched on",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/api/user-plans/en",
           "label": "Plans API behind the English pricing page (limits, monthCost and annualCost in US cents)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/startupannual",
           "label": "Startup annual order page",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/webinarannual",
           "label": "Webinar annual order page",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/unlimitedannual",
           "label": "Unlimited annual order page",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/terms-and-conditions",
           "label": "Systeme.io terms and conditions (refunds, automatic upgrades, free-plan revenue limit)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/1509-how-systeme-io-subscription-plans-are-moderated",
           "label": "Help center: how Systeme.io subscription plans work (upgrade, downgrade)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/1758-how-to-cancel-a-subscription-to-systeme-io",
@@ -7876,57 +8618,57 @@
         {
           "url": "https://help.systeme.io/article/1709-invite-assistant-account",
           "label": "Help center: inviting assistant (staff) accounts",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/4243-how-to-create-a-sub-account-on-systeme-io",
           "label": "Help center: sub-accounts",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/4483-how-to-send-sms-messages-with-systeme-io",
           "label": "Help center: sending SMS through Twilio",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/286-how-to-remove-the-affiliate-badge-from-your-page",
           "label": "Help center: removing the Systeme.io affiliate badge (paid plans only)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/7532-white-label-feature",
           "label": "Help center: white label feature",
-          "checkedOn": "2026-11-06"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/225-how-to-connect-your-stripe-account-to-systeme-io",
           "label": "Help center: connecting your own Stripe account",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/free-migration",
           "label": "Systeme.io free migration service page",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://stripe.com/pricing",
           "label": "Stripe standard US pricing (card processing)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/api/user-plans/fr",
           "label": "Plans API for the French site (EUR prices)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/api/user-plans/pt",
           "label": "Plans API for the Portuguese site (BRL prices)",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page after clicking the Startup plan's Start for free button",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/why-systeme",
@@ -8031,7 +8773,7 @@
         {
           "url": "https://help.systeme.io/article/286-how-to-remove-the-affiliate-badge-from-your-page",
           "label": "Systeme.io help center: badge",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/2223-how-to-set-up-payment-on-delivery-on-systeme-io",
@@ -8631,7 +9373,7 @@
         {
           "url": "https://systeme.io/free-migration",
           "label": "Systeme.io free migration service page, saved again (same offer and conditions)",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/2010-how-to-benefit-from-a-free-migration-to-systeme-io",
@@ -8661,17 +9403,17 @@
         {
           "url": "https://help.systeme.io/article/1709-invite-assistant-account",
           "label": "Systeme.io help center: assistant accounts, saved again",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/4243-how-to-create-a-sub-account-on-systeme-io",
           "label": "Systeme.io help center: sub-accounts, saved again",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/7532-white-label-feature",
           "label": "Systeme.io help center: white label feature, saved again (updated 12 November 2026)",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://systeme.io/white-label",
@@ -8686,7 +9428,7 @@
         {
           "url": "https://help.systeme.io/article/264-cancel-subscription-systeme",
           "label": "Systeme.io help center: canceling a Systeme.io subscription (updated article)",
-          "checkedOn": "2026-12-02"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/137-how-to-cancel-a-customers-subscription",
@@ -8766,7 +9508,7 @@
         {
           "url": "https://help.systeme.io/article/4483-how-to-send-sms-messages-with-systeme-io",
           "label": "Help center: sending SMS through Twilio (templates, sender types, Send SMS action, statistics), saved again",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/4477-how-to-integrate-your-twilio-account-with-systemeio",
@@ -8816,7 +9558,7 @@
         {
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page, saved again to check the booking calendar rows (events per plan)",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/category/model-context-protocol-mcp",
@@ -8906,7 +9648,7 @@
         {
           "url": "https://systeme.io/pricing",
           "label": "Systeme.io pricing page, saved again to check for AI or MCP rows",
-          "checkedOn": "2026-12-03"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://help.systeme.io/article/3730-which-links-are-not-allowed-in-emails-sent-from-systeme-io",
@@ -8942,6 +9684,111 @@
           "url": "https://help.systeme.io/article/340-how-to-add-a-downloadable-file",
           "label": "Systeme.io help center: adding a downloadable file to a page",
           "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://systeme.io/pricing",
+          "label": "Systeme.io pricing page (monthly billing, default view), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/pricing",
+          "label": "Systeme.io pricing page with the Annual billing toggle switched on, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/pricing",
+          "label": "Systeme.io pricing page after clicking the Startup plan's Start for free button, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/api/user-plans/en",
+          "label": "Plans API behind the English pricing page (limits, monthCost and annualCost in US cents), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/api/user-plans/fr",
+          "label": "Plans API for the French site (EUR prices), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/api/user-plans/pt",
+          "label": "Plans API for the Portuguese site (BRL prices), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/startupannual",
+          "label": "Startup annual order page, recheck ($170 a year)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/webinarannual",
+          "label": "Webinar annual order page, recheck ($470 a year)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/unlimitedannual",
+          "label": "Unlimited annual order page, recheck ($970 a year)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/terms-and-conditions",
+          "label": "Systeme.io terms and conditions (refunds, automatic upgrades, free-plan revenue limit), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://systeme.io/free-migration",
+          "label": "Systeme.io free migration service page, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/1509-how-systeme-io-subscription-plans-are-moderated",
+          "label": "Help center: how Systeme.io subscription plans work (upgrade, downgrade, free-plan revenue limit), recheck (updated 7 October 2026)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/264-cancel-subscription-systeme",
+          "label": "Help center: canceling a Systeme.io subscription, recheck (the older article 1758 address now shows Page not found)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/1709-invite-assistant-account",
+          "label": "Help center: inviting assistant (staff) accounts, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/4243-how-to-create-a-sub-account-on-systeme-io",
+          "label": "Help center: sub-accounts, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/4483-how-to-send-sms-messages-with-systeme-io",
+          "label": "Help center: sending SMS through Twilio, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/286-how-to-remove-the-affiliate-badge-from-your-page",
+          "label": "Help center: removing the Systeme.io affiliate badge (paid plans only), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/7532-white-label-feature",
+          "label": "Help center: white label feature, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://help.systeme.io/article/225-how-to-connect-your-stripe-account-to-systeme-io",
+          "label": "Help center: connecting your own Stripe account, recheck (updated 26 November 2026)",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe standard US pricing overview (domestic card rate), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://stripe.com/payments/pricing",
+          "label": "Stripe payments pricing details (card surcharges), opened from the pricing page's See pricing details link",
+          "checkedOn": "2026-12-09"
         }
       ]
     },
@@ -8956,7 +9803,7 @@
       "page": "https://cinchstack.com/tools/webflow/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "not-checkable"
       },
       "freeTier": {
@@ -9609,7 +10456,7 @@
       "page": "https://cinchstack.com/tools/wix/pricing/",
       "checkedOn": "2026-09-27",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -9853,7 +10700,7 @@
       "page": "https://cinchstack.com/tools/woocommerce/pricing/",
       "checkedOn": "2026-09-26",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "passed"
       },
       "freeTier": {
@@ -10309,9 +11156,9 @@
       "website": "https://www.zoho.com/crm/",
       "pricingPage": "https://www.zoho.com/crm/zohocrm-pricing.html",
       "page": "https://cinchstack.com/tools/zoho-crm/pricing/",
-      "checkedOn": "2026-09-27",
+      "checkedOn": "2026-12-09",
       "automatedCheck": {
-        "ranOn": "2026-11-30",
+        "ranOn": "2026-12-09",
         "status": "not-checkable"
       },
       "freeTier": {
@@ -10340,7 +11187,7 @@
             "2 profiles, 2 roles"
           ],
           "note": "Hard-capped at 3 users; there is no way to add a 4th user on this edition.",
-          "source": "https://www.zoho.com/crm/zohocrm-pricing.html"
+          "source": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html"
         },
         {
           "id": "standard",
@@ -10351,7 +11198,7 @@
           "seatsIncluded": null,
           "limits": [
             "Mass Email capped at 250/day per organization (about 7,500/month)",
-            "Individual emails capped at 50/user/day, max 200/org/day",
+            "Individual emails capped at 300/user/day (the comparison table showed 50/user/day, max 200/org/day, on 27 September 2026)",
             "100,000 records (200MB) total storage",
             "100 custom reports; unlimited custom dashboards",
             "5 profiles, 5 roles, 20 groups, 10 custom modules, 100 custom email templates",
@@ -10374,7 +11221,7 @@
             "10 sales pipelines, 25 custom modules",
             "15 profiles, 25 roles, 30 groups"
           ],
-          "note": "US$35/user/month paid month-to-month, or US$23/user/month billed annually (US$276/user/year). Zoho's 'Most Popular' edition.",
+          "note": "US$35/user/month paid month-to-month, or US$23/user/month billed annually (US$276/user/year). Marked 'Most Popular' on Zoho's global pricing page; the separate US pricing page (/en-us/) gives that badge to Enterprise instead.",
           "source": "https://www.zoho.com/crm/complete-feature-list.html"
         },
         {
@@ -10388,9 +11235,9 @@
             "Mass Email capped at 1,000/day per organization (about 30,000/month)",
             "20 sales pipelines, 200 custom modules",
             "25 profiles, 250 roles, 50 groups",
-            "Lite User seats available at US$15/month month-to-month or US$12/month billed annually"
+            "Lite User seats available at US$15/month month-to-month or US$12/month billed annually, only with at least 25 regular user licenses"
           ],
-          "note": "US$50/user/month paid month-to-month, or US$40/user/month billed annually (US$480/user/year).",
+          "note": "US$50/user/month paid month-to-month, or US$40/user/month billed annually (US$480/user/year). Marked 'Most Popular' on the US pricing page (/en-us/); the global pricing page still marks Professional.",
           "source": "https://www.zoho.com/crm/complete-feature-list.html"
         },
         {
@@ -10404,7 +11251,7 @@
             "Mass Email capped at 2,000/day per organization (about 60,000/month) - the highest Zoho CRM tier, still short of very high-volume sending needs",
             "50 sales pipelines, 500 custom modules",
             "200 profiles, 500 roles, 250 groups",
-            "Lite User seats available at US$15/month month-to-month or US$12/month billed annually"
+            "Lite User seats available at US$15/month month-to-month or US$12/month billed annually, only with at least 25 regular user licenses"
           ],
           "note": "US$65/user/month paid month-to-month, or US$52/user/month billed annually (US$624/user/year). Not shown as a card on the main pricing page (only Free, Standard, Professional and Enterprise are); listed on Zoho's feature-comparison page with its own self-serve 'Try Now' trial. Zoho's FAQ describes it as 'tailored for large-scale, bespoke deployments ... with consultation with experts and migration assistance.'",
           "source": "https://www.zoho.com/crm/complete-feature-list.html"
@@ -10416,7 +11263,7 @@
           "name": "Lite User license (Enterprise/Ultimate)",
           "price": 12,
           "unit": "per user per month, billed annually (US$15/user/month paid month-to-month)",
-          "note": "A limited-access seat type cheaper than a full user license. Not available on Free, Standard or Professional.",
+          "note": "A limited-access seat type cheaper than a full user license. Not available on Free, Standard or Professional. A tooltip on the feature-comparison table's Lite Users row says Lite users can be added to Enterprise and Ultimate licenses only with a minimum of 25 regular user licenses, so a smaller team cannot buy them.",
           "source": "https://www.zoho.com/crm/complete-feature-list.html"
         },
         {
@@ -10507,33 +11354,73 @@
         "Zoho CRM does not list a native SMS/texting feature or per-SMS rate on its pricing or feature-comparison pages; the standard 200/1,000/5,000-SMS-per-month assumptions used for this layer's scenarios are not reflected in any scenario line.",
         "No Zoho CRM edition's published Mass Email cap reaches 100,000 emails/month (Ultimate's is about 60,000/month); what it would actually cost to send 100,000/month (a different Zoho product, or a support-approved limit increase) is not published.",
         "Additional Portal user license pricing is referenced ('Pricing for additional portal user licenses') on the feature-comparison page, but no figure is shown there.",
-        "Whether Zoho shows non-USD pricing (e.g. INR) to visitors it detects as being outside the US: we saw only 'US$'-prefixed prices, the bare pricing URL redirected to the /en-us/ path, and a direct /en-in/ path returned a 404; we did not test IP-based geolocation from other countries directly."
+        "Whether Zoho shows non-USD pricing (e.g. INR) to visitors it detects as being outside the US: we saw only 'US$'-prefixed prices, the bare pricing URL redirected to the /en-us/ path in September 2026 (in December 2026 it showed a 'Visit the US page' banner instead), and a direct /en-in/ path returned a 404; we did not test IP-based geolocation from other countries directly."
       ],
       "sources": [
         {
           "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
           "label": "Zoho CRM pricing page, default view (Annually selected), en-US",
-          "checkedOn": "2026-09-26"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
           "label": "Zoho CRM pricing page, Monthly billing toggle clicked, FAQ expanded",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
           "label": "Zoho CRM pricing page, Annually billing toggle clicked back, FAQ expanded",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.zoho.com/crm/complete-feature-list.html",
           "label": "Zoho CRM complete feature-comparison table, all rows expanded, Free through Ultimate, both Annually and Monthly prices",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
         },
         {
           "url": "https://www.zoho.com/en-in/crm/zohocrm-pricing.html",
           "label": "India-locale path check: returned HTTP 404, no separate localized pricing page found at this path",
-          "checkedOn": "2026-09-27"
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+          "label": "Zoho CRM pricing page, default view (Annually selected), global page with a 'Visit the US page' banner (no longer redirects to /en-us/), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+          "label": "Zoho CRM pricing page, global page, FAQ expanded, Monthly billing toggle clicked, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+          "label": "Zoho CRM pricing page, global page, FAQ expanded, Annually billing toggle clicked back, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
+          "label": "Zoho CRM US pricing page, default view (Annually selected; Enterprise marked 'Most Popular', QuickBooks integration on the Professional card), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
+          "label": "Zoho CRM US pricing page, Monthly billing toggle clicked, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/crm/complete-feature-list.html",
+          "label": "Zoho CRM complete feature-comparison table, all rows expanded, Free through Ultimate, both Annually and Monthly prices, recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/crm/complete-feature-list.html",
+          "label": "Zoho CRM feature-comparison table, all rows expanded, with the Lite Users row's tooltip shown (Lite users need at least 25 regular user licenses), recheck",
+          "checkedOn": "2026-12-09"
+        },
+        {
+          "url": "https://www.zoho.com/en-in/crm/zohocrm-pricing.html",
+          "label": "India-locale path check, recheck: still returns HTTP 404",
+          "checkedOn": "2026-12-09"
         }
       ]
     }
